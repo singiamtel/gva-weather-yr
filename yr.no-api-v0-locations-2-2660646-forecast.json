@@ -1,41 +1,41 @@
 {
-  "created": "2026-12-19T12:22:07+01:00",
-  "update": "2026-12-19T13:22:07+01:00",
+  "created": "2026-12-19T20:15:57+01:00",
+  "update": "2026-12-19T21:15:57+01:00",
   "uv": {
     "duration": {
       "days": 2,
-      "hours": 11
+      "hours": 14
     },
     "url": "https://dsa.no/sol-og-solarium/slik-beskytter-du-deg-i-sola",
     "displayUrl": "dsa.no"
   },
   "dayIntervals": [
     {
-      "start": "2026-12-19T13:00:00+01:00",
+      "start": "2026-12-19T22:00:00+01:00",
       "end": "2026-12-19T23:00:00+01:00",
       "twentyFourHourSymbol": "heavyrain",
       "twelveHourSymbols": [
         null,
-        "rain"
+        "heavyrain"
       ],
       "sixHourSymbols": [
         null,
         null,
-        "heavyrain",
-        "rain"
+        null,
+        "heavyrain"
       ],
       "symbolConfidence": "None",
       "precipitation": {
-        "value": 13.8
+        "value": 7.6
       },
       "temperature": {
-        "value": 8.5,
-        "min": 5.2,
-        "max": 8.5
+        "value": 5.6,
+        "min": 5.3,
+        "max": 5.6
       },
       "wind": {
-        "min": 1.2,
-        "max": 4.4
+        "min": 0.9,
+        "max": 1.1
       }
     },
     {
@@ -44,26 +44,26 @@
       "twentyFourHourSymbol": "lightrainshowers_day",
       "twelveHourSymbols": [
         "lightrainshowers_day",
-        "rain"
+        "lightrain"
       ],
       "sixHourSymbols": [
-        "lightrainshowers_night",
+        "rainshowers_night",
+        "fog",
         "lightrainshowers_day",
-        "rainshowers_day",
-        "rain"
+        "lightrain"
       ],
       "symbolConfidence": "None",
       "precipitation": {
-        "value": 9.0
+        "value": 6.5
       },
       "temperature": {
-        "value": 5.1,
-        "min": 2.5,
-        "max": 5.9
+        "value": 7.3,
+        "min": 1.4,
+        "max": 7.7
       },
       "wind": {
-        "min": 0.8,
-        "max": 2.6
+        "min": 0.6,
+        "max": 3
       }
     },
     {
@@ -71,27 +71,27 @@
       "end": "2026-12-21T23:00:00+01:00",
       "twentyFourHourSymbol": "lightrain",
       "twelveHourSymbols": [
-        "rain",
-        "lightrain"
+        "lightrain",
+        "cloudy"
       ],
       "sixHourSymbols": [
-        "heavyrain",
+        "rain",
         "lightrain",
-        "partlycloudy_day",
-        "lightrain"
+        "cloudy",
+        "cloudy"
       ],
       "symbolConfidence": "None",
       "precipitation": {
-        "value": 9.9
+        "value": 6.2
       },
       "temperature": {
-        "value": 6,
-        "min": 3.3,
-        "max": 6
+        "value": 5.7,
+        "min": 3,
+        "max": 5.9
       },
       "wind": {
-        "min": 1.7,
-        "max": 3.7
+        "min": 1.8,
+        "max": 3.5
       }
     },
     {
@@ -99,27 +99,27 @@
       "end": "2026-12-22T23:00:00+01:00",
       "twentyFourHourSymbol": "lightrain",
       "twelveHourSymbols": [
-        "rain",
+        "sleet",
         "lightrain"
       ],
       "sixHourSymbols": [
-        "rain",
-        "rain",
+        "lightrain",
+        "heavysleet",
         "lightrain",
         "cloudy"
       ],
       "symbolConfidence": "None",
       "precipitation": {
-        "value": 9.9
+        "value": 8.9
       },
       "temperature": {
-        "value": 3,
+        "value": 2.2,
         "min": 1.7,
         "max": 3.5
       },
       "wind": {
         "min": 0.3,
-        "max": 1.9
+        "max": 1.8
       }
     },
     {
@@ -294,55 +294,6 @@
   "shortIntervals": [
     {
       "symbol": {
-        "n": 5,
-        "clouds": 2,
-        "precipPhase": "Rain",
-        "precip": 2,
-        "var": "Sun",
-        "sunup": false
-      },
-      "symbolCode": {
-        "next1Hour": "rainshowers_day",
-        "next6Hours": "heavyrain",
-        "next12Hours": "rain"
-      },
-      "precipitation": {
-        "value": 0.9
-      },
-      "temperature": {
-        "value": 8.5
-      },
-      "wind": {
-        "direction": 250,
-        "speed": 3.7
-      },
-      "feelsLike": {
-        "value": 6
-      },
-      "pressure": {
-        "value": 997
-      },
-      "uvIndex": {
-        "value": 0.7
-      },
-      "cloudCover": {
-        "value": 55,
-        "high": 28,
-        "middle": 46,
-        "low": 6,
-        "fog": 0
-      },
-      "humidity": {
-        "value": 87.4
-      },
-      "dewPoint": {
-        "value": 6.5
-      },
-      "start": "2026-12-19T14:00:00+01:00",
-      "end": "2026-12-19T15:00:00+01:00"
-    },
-    {
-      "symbol": {
         "n": 10,
         "clouds": 3,
         "precipPhase": "Rain",
@@ -352,138 +303,90 @@
       "symbolCode": {
         "next1Hour": "heavyrain",
         "next6Hours": "heavyrain",
-        "next12Hours": "rain"
+        "next12Hours": "lightrain"
       },
       "precipitation": {
-        "value": 1.9
+        "value": 3.8
       },
       "temperature": {
-        "value": 8.4
+        "value": 5.3
       },
       "wind": {
-        "direction": 248,
-        "speed": 4.4
+        "direction": 76,
+        "speed": 0.9
       },
       "feelsLike": {
-        "value": 6
+        "value": 5.3
       },
       "pressure": {
-        "value": 997
-      },
-      "uvIndex": {
-        "value": 0.3
-      },
-      "cloudCover": {
-        "value": 100,
-        "high": 93,
-        "middle": 100,
-        "low": 31,
-        "fog": 0
-      },
-      "humidity": {
-        "value": 84.6
-      },
-      "dewPoint": {
-        "value": 5.9
-      },
-      "start": "2026-12-19T15:00:00+01:00",
-      "end": "2026-12-19T16:00:00+01:00"
-    },
-    {
-      "symbol": {
-        "n": 10,
-        "clouds": 3,
-        "precipPhase": "Rain",
-        "precip": 3,
-        "sunup": false
-      },
-      "symbolCode": {
-        "next1Hour": "heavyrain",
-        "next6Hours": "heavyrain",
-        "next12Hours": "rain"
-      },
-      "precipitation": {
-        "value": 2.1
-      },
-      "temperature": {
-        "value": 6.9
-      },
-      "wind": {
-        "direction": 231,
-        "speed": 2.1
-      },
-      "feelsLike": {
-        "value": 5
-      },
-      "pressure": {
-        "value": 997
-      },
-      "uvIndex": {
-        "value": 0.1
-      },
-      "cloudCover": {
-        "value": 98,
-        "high": 80,
-        "middle": 98,
-        "low": 31,
-        "fog": 0
-      },
-      "humidity": {
-        "value": 90.7
-      },
-      "dewPoint": {
-        "value": 5.4
-      },
-      "start": "2026-12-19T16:00:00+01:00",
-      "end": "2026-12-19T17:00:00+01:00"
-    },
-    {
-      "symbol": {
-        "n": 10,
-        "clouds": 3,
-        "precipPhase": "Rain",
-        "precip": 3,
-        "sunup": false
-      },
-      "symbolCode": {
-        "next1Hour": "heavyrain",
-        "next6Hours": "heavyrain",
-        "next12Hours": "rain"
-      },
-      "precipitation": {
-        "value": 2.9
-      },
-      "temperature": {
-        "value": 6.6
-      },
-      "wind": {
-        "direction": 179,
-        "speed": 1.6
-      },
-      "feelsLike": {
-        "value": 6
-      },
-      "pressure": {
-        "value": 997
+        "value": 998
       },
       "uvIndex": {
         "value": 0
       },
       "cloudCover": {
-        "value": 98,
-        "high": 77,
-        "middle": 93,
-        "low": 27,
+        "value": 100,
+        "high": 98,
+        "middle": 100,
+        "low": 96,
         "fog": 0
       },
       "humidity": {
-        "value": 88.9
+        "value": 96.4
       },
       "dewPoint": {
-        "value": 4.8
+        "value": 4.7
       },
-      "start": "2026-12-19T17:00:00+01:00",
-      "end": "2026-12-19T18:00:00+01:00"
+      "start": "2026-12-19T23:00:00+01:00",
+      "end": "2026-12-20T00:00:00+01:00"
+    },
+    {
+      "symbol": {
+        "n": 10,
+        "clouds": 3,
+        "precipPhase": "Rain",
+        "precip": 3,
+        "sunup": false
+      },
+      "symbolCode": {
+        "next1Hour": "heavyrain",
+        "next6Hours": "rainshowers_night",
+        "next12Hours": "lightrainshowers_day"
+      },
+      "precipitation": {
+        "value": 2.7
+      },
+      "temperature": {
+        "value": 5.1
+      },
+      "wind": {
+        "direction": 95,
+        "speed": 0.6
+      },
+      "feelsLike": {
+        "value": 5.1
+      },
+      "pressure": {
+        "value": 998
+      },
+      "uvIndex": {
+        "value": 0
+      },
+      "cloudCover": {
+        "value": 100,
+        "high": 99,
+        "middle": 100,
+        "low": 100,
+        "fog": 0
+      },
+      "humidity": {
+        "value": 96.5
+      },
+      "dewPoint": {
+        "value": 4.5
+      },
+      "start": "2026-12-20T00:00:00+01:00",
+      "end": "2026-12-20T01:00:00+01:00"
     },
     {
       "symbol": {
@@ -495,21 +398,116 @@
       },
       "symbolCode": {
         "next1Hour": "rain",
-        "next6Hours": "rain",
-        "next12Hours": "lightrainshowers_night"
+        "next6Hours": "lightrainshowers_night",
+        "next12Hours": "lightrainshowers_day"
       },
       "precipitation": {
-        "value": 0.8
+        "value": 0.6
       },
       "temperature": {
-        "value": 6
+        "value": 4.9
       },
       "wind": {
-        "direction": 157,
-        "speed": 1.2
+        "direction": 138,
+        "speed": 0.9
       },
       "feelsLike": {
-        "value": 6
+        "value": 4.9
+      },
+      "pressure": {
+        "value": 998
+      },
+      "uvIndex": {
+        "value": 0
+      },
+      "cloudCover": {
+        "value": 100,
+        "high": 87,
+        "middle": 98,
+        "low": 98,
+        "fog": 0
+      },
+      "humidity": {
+        "value": 95.7
+      },
+      "dewPoint": {
+        "value": 4.2
+      },
+      "start": "2026-12-20T01:00:00+01:00",
+      "end": "2026-12-20T02:00:00+01:00"
+    },
+    {
+      "symbol": {
+        "n": 46,
+        "clouds": 3,
+        "precipPhase": "Rain",
+        "precip": 1,
+        "sunup": false
+      },
+      "symbolCode": {
+        "next1Hour": "lightrain",
+        "next6Hours": "partlycloudy_night",
+        "next12Hours": "partlycloudy_day"
+      },
+      "precipitation": {
+        "value": 0.3
+      },
+      "temperature": {
+        "value": 4.7
+      },
+      "wind": {
+        "direction": 117,
+        "speed": 0.7
+      },
+      "feelsLike": {
+        "value": 4.7
+      },
+      "pressure": {
+        "value": 997
+      },
+      "uvIndex": {
+        "value": 0
+      },
+      "cloudCover": {
+        "value": 100,
+        "high": 40,
+        "middle": 98,
+        "low": 76,
+        "fog": 0
+      },
+      "humidity": {
+        "value": 95.7
+      },
+      "dewPoint": {
+        "value": 4
+      },
+      "start": "2026-12-20T02:00:00+01:00",
+      "end": "2026-12-20T03:00:00+01:00"
+    },
+    {
+      "symbol": {
+        "n": 4,
+        "clouds": 3,
+        "precip": 0,
+        "sunup": false
+      },
+      "symbolCode": {
+        "next1Hour": "cloudy",
+        "next6Hours": "partlycloudy_night",
+        "next12Hours": "lightrainshowers_day"
+      },
+      "precipitation": {
+        "value": 0
+      },
+      "temperature": {
+        "value": 4.5
+      },
+      "wind": {
+        "direction": 237,
+        "speed": 0.6
+      },
+      "feelsLike": {
+        "value": 4.5
       },
       "pressure": {
         "value": 997
@@ -519,354 +517,19 @@
       },
       "cloudCover": {
         "value": 96,
-        "high": 61,
-        "middle": 93,
-        "low": 22,
-        "fog": 0
+        "high": 71,
+        "middle": 79,
+        "low": 61,
+        "fog": 3
       },
       "humidity": {
-        "value": 92.1
-      },
-      "dewPoint": {
-        "value": 4.7
-      },
-      "start": "2026-12-19T18:00:00+01:00",
-      "end": "2026-12-19T19:00:00+01:00"
-    },
-    {
-      "symbol": {
-        "n": 10,
-        "clouds": 3,
-        "precipPhase": "Rain",
-        "precip": 3,
-        "sunup": false
-      },
-      "symbolCode": {
-        "next1Hour": "heavyrain",
-        "next6Hours": "rain",
-        "next12Hours": "lightrainshowers_night"
-      },
-      "precipitation": {
-        "value": 2
-      },
-      "temperature": {
-        "value": 5.2
-      },
-      "wind": {
-        "direction": 169,
-        "speed": 1.5
-      },
-      "feelsLike": {
-        "value": 4
-      },
-      "pressure": {
-        "value": 998
-      },
-      "uvIndex": {
-        "value": 0
-      },
-      "cloudCover": {
-        "value": 100,
-        "high": 96,
-        "middle": 100,
-        "low": 80,
-        "fog": 0
-      },
-      "humidity": {
-        "value": 94.4
-      },
-      "dewPoint": {
-        "value": 4.3
-      },
-      "start": "2026-12-19T19:00:00+01:00",
-      "end": "2026-12-19T20:00:00+01:00"
-    },
-    {
-      "symbol": {
-        "n": 10,
-        "clouds": 3,
-        "precipPhase": "Rain",
-        "precip": 3,
-        "sunup": false
-      },
-      "symbolCode": {
-        "next1Hour": "heavyrain",
-        "next6Hours": "rain",
-        "next12Hours": "lightrainshowers_night"
-      },
-      "precipitation": {
-        "value": 1
-      },
-      "temperature": {
-        "value": 5.4
-      },
-      "wind": {
-        "direction": 130,
-        "speed": 2.3
-      },
-      "feelsLike": {
-        "value": 4
-      },
-      "pressure": {
-        "value": 998
-      },
-      "uvIndex": {
-        "value": 0
-      },
-      "cloudCover": {
-        "value": 100,
-        "high": 95,
-        "middle": 99,
-        "low": 45,
-        "fog": 0
-      },
-      "humidity": {
-        "value": 94.1
-      },
-      "dewPoint": {
-        "value": 4.4
-      },
-      "start": "2026-12-19T20:00:00+01:00",
-      "end": "2026-12-19T21:00:00+01:00"
-    },
-    {
-      "symbol": {
-        "n": 10,
-        "clouds": 3,
-        "precipPhase": "Rain",
-        "precip": 3,
-        "sunup": false
-      },
-      "symbolCode": {
-        "next1Hour": "heavyrain",
-        "next6Hours": "rain",
-        "next12Hours": "lightrainshowers_night"
-      },
-      "precipitation": {
-        "value": 2
-      },
-      "temperature": {
-        "value": 5.2
-      },
-      "wind": {
-        "direction": 139,
-        "speed": 2
-      },
-      "feelsLike": {
-        "value": 4
-      },
-      "pressure": {
-        "value": 998
-      },
-      "uvIndex": {
-        "value": 0
-      },
-      "cloudCover": {
-        "value": 100,
-        "high": 95,
-        "middle": 100,
-        "low": 100,
-        "fog": 0
-      },
-      "humidity": {
-        "value": 92.3
-      },
-      "dewPoint": {
-        "value": 4
-      },
-      "start": "2026-12-19T21:00:00+01:00",
-      "end": "2026-12-19T22:00:00+01:00"
-    },
-    {
-      "symbol": {
-        "n": 46,
-        "clouds": 3,
-        "precipPhase": "Rain",
-        "precip": 1,
-        "sunup": false
-      },
-      "symbolCode": {
-        "next1Hour": "lightrain",
-        "next6Hours": "lightrain",
-        "next12Hours": "lightrainshowers_night"
-      },
-      "precipitation": {
-        "value": 0.2
-      },
-      "temperature": {
-        "value": 5.7
-      },
-      "wind": {
-        "direction": 146,
-        "speed": 2.5
-      },
-      "feelsLike": {
-        "value": 4
-      },
-      "pressure": {
-        "value": 998
-      },
-      "uvIndex": {
-        "value": 0
-      },
-      "cloudCover": {
-        "value": 100,
-        "high": 99,
-        "middle": 97,
-        "low": 46,
-        "fog": 0
-      },
-      "humidity": {
-        "value": 92.1
-      },
-      "dewPoint": {
-        "value": 4.4
-      },
-      "start": "2026-12-19T22:00:00+01:00",
-      "end": "2026-12-19T23:00:00+01:00"
-    },
-    {
-      "symbol": {
-        "n": 4,
-        "clouds": 3,
-        "precip": 0,
-        "sunup": false
-      },
-      "symbolCode": {
-        "next1Hour": "cloudy",
-        "next6Hours": "lightrainshowers_night",
-        "next12Hours": "lightrainshowers_day"
-      },
-      "precipitation": {
-        "value": 0
-      },
-      "temperature": {
-        "value": 5.7
-      },
-      "wind": {
-        "direction": 158,
-        "speed": 1.9
-      },
-      "feelsLike": {
-        "value": 4
-      },
-      "pressure": {
-        "value": 997
-      },
-      "uvIndex": {
-        "value": 0
-      },
-      "cloudCover": {
-        "value": 100,
-        "high": 99,
-        "middle": 95,
-        "low": 41,
-        "fog": 0
-      },
-      "humidity": {
-        "value": 90.3
-      },
-      "dewPoint": {
-        "value": 4.1
-      },
-      "start": "2026-12-19T23:00:00+01:00",
-      "end": "2026-12-20T00:00:00+01:00"
-    },
-    {
-      "symbol": {
-        "n": 46,
-        "clouds": 3,
-        "precipPhase": "Rain",
-        "precip": 1,
-        "sunup": false
-      },
-      "symbolCode": {
-        "next1Hour": "lightrain",
-        "next6Hours": "lightrainshowers_night",
-        "next12Hours": "lightrainshowers_day"
-      },
-      "precipitation": {
-        "value": 0.2
-      },
-      "temperature": {
-        "value": 5.7
-      },
-      "wind": {
-        "direction": 331,
-        "speed": 0.8
-      },
-      "feelsLike": {
-        "value": 5.7
-      },
-      "pressure": {
-        "value": 997
-      },
-      "uvIndex": {
-        "value": 0
-      },
-      "cloudCover": {
-        "value": 100,
-        "high": 99,
-        "middle": 98,
-        "low": 1,
-        "fog": 0
-      },
-      "humidity": {
-        "value": 89.5
-      },
-      "dewPoint": {
-        "value": 4
-      },
-      "start": "2026-12-20T00:00:00+01:00",
-      "end": "2026-12-20T01:00:00+01:00"
-    },
-    {
-      "symbol": {
-        "n": 46,
-        "clouds": 3,
-        "precipPhase": "Rain",
-        "precip": 1,
-        "sunup": false
-      },
-      "symbolCode": {
-        "next1Hour": "lightrain",
-        "next6Hours": "partlycloudy_night",
-        "next12Hours": "lightrainshowers_day"
-      },
-      "precipitation": {
-        "value": 0.3
-      },
-      "temperature": {
-        "value": 5.1
-      },
-      "wind": {
-        "direction": 305,
-        "speed": 0.8
-      },
-      "feelsLike": {
-        "value": 5.1
-      },
-      "pressure": {
-        "value": 996
-      },
-      "uvIndex": {
-        "value": 0
-      },
-      "cloudCover": {
-        "value": 98,
-        "high": 94,
-        "middle": 96,
-        "low": 6,
-        "fog": 0
-      },
-      "humidity": {
-        "value": 91.2
+        "value": 95.4
       },
       "dewPoint": {
         "value": 3.7
       },
-      "start": "2026-12-20T01:00:00+01:00",
-      "end": "2026-12-20T02:00:00+01:00"
+      "start": "2026-12-20T03:00:00+01:00",
+      "end": "2026-12-20T04:00:00+01:00"
     },
     {
       "symbol": {
@@ -877,91 +540,43 @@
       },
       "symbolCode": {
         "next1Hour": "cloudy",
-        "next6Hours": "partlycloudy_night",
+        "next6Hours": "fog",
         "next12Hours": "lightrainshowers_day"
       },
       "precipitation": {
         "value": 0
       },
       "temperature": {
-        "value": 4.6
+        "value": 3.8
       },
       "wind": {
-        "direction": 208,
+        "direction": 256,
         "speed": 0.8
       },
       "feelsLike": {
-        "value": 4.6
+        "value": 3.8
       },
       "pressure": {
-        "value": 996
+        "value": 997
       },
       "uvIndex": {
         "value": 0
       },
       "cloudCover": {
-        "value": 98,
-        "high": 91,
-        "middle": 92,
-        "low": 27,
-        "fog": 0
+        "value": 96,
+        "high": 67,
+        "middle": 59,
+        "low": 70,
+        "fog": 9
       },
       "humidity": {
-        "value": 92
+        "value": 96.7
       },
       "dewPoint": {
-        "value": 3.3
+        "value": 3.2
       },
-      "start": "2026-12-20T02:00:00+01:00",
-      "end": "2026-12-20T03:00:00+01:00"
-    },
-    {
-      "symbol": {
-        "n": 46,
-        "clouds": 3,
-        "precipPhase": "Rain",
-        "precip": 1,
-        "sunup": false
-      },
-      "symbolCode": {
-        "next1Hour": "lightrain",
-        "next6Hours": "partlycloudy_night",
-        "next12Hours": "lightrainshowers_day"
-      },
-      "precipitation": {
-        "value": 0.2
-      },
-      "temperature": {
-        "value": 4.3
-      },
-      "wind": {
-        "direction": 228,
-        "speed": 1.1
-      },
-      "feelsLike": {
-        "value": 4.3
-      },
-      "pressure": {
-        "value": 996
-      },
-      "uvIndex": {
-        "value": 0
-      },
-      "cloudCover": {
-        "value": 100,
-        "high": 94,
-        "middle": 99,
-        "low": 23,
-        "fog": 0
-      },
-      "humidity": {
-        "value": 92.8
-      },
-      "dewPoint": {
-        "value": 3.1
-      },
-      "start": "2026-12-20T03:00:00+01:00",
-      "end": "2026-12-20T04:00:00+01:00"
+      "start": "2026-12-20T04:00:00+01:00",
+      "end": "2026-12-20T05:00:00+01:00"
     },
     {
       "symbol": {
@@ -973,229 +588,179 @@
       },
       "symbolCode": {
         "next1Hour": "partlycloudy_night",
-        "next6Hours": "partlycloudy_night",
+        "next6Hours": "fog",
         "next12Hours": "lightrainshowers_day"
       },
       "precipitation": {
         "value": 0
       },
       "temperature": {
-        "value": 4
+        "value": 3.8
       },
       "wind": {
-        "direction": 291,
-        "speed": 1
+        "direction": 292,
+        "speed": 1.1
       },
       "feelsLike": {
-        "value": 4
+        "value": 3.8
       },
       "pressure": {
-        "value": 995
+        "value": 996
       },
       "uvIndex": {
         "value": 0
       },
       "cloudCover": {
-        "value": 58,
-        "high": 13,
-        "middle": 50,
-        "low": 10,
-        "fog": 0
+        "value": 59,
+        "high": 29,
+        "middle": 37,
+        "low": 37,
+        "fog": 14
       },
       "humidity": {
-        "value": 92.8
+        "value": 96.9
       },
       "dewPoint": {
-        "value": 2.8
-      },
-      "start": "2026-12-20T04:00:00+01:00",
-      "end": "2026-12-20T05:00:00+01:00"
-    },
-    {
-      "symbol": {
-        "n": 2,
-        "clouds": 1,
-        "precip": 0,
-        "var": "Moon",
-        "sunup": false
-      },
-      "symbolCode": {
-        "next1Hour": "fair_night",
-        "next6Hours": "lightrainshowers_day",
-        "next12Hours": "lightrainshowers_day"
-      },
-      "precipitation": {
-        "value": 0
-      },
-      "temperature": {
-        "value": 3.5
-      },
-      "wind": {
-        "direction": 283,
-        "speed": 0.9
-      },
-      "feelsLike": {
-        "value": 3.5
-      },
-      "pressure": {
-        "value": 995
-      },
-      "uvIndex": {
-        "value": 0
-      },
-      "cloudCover": {
-        "value": 23,
-        "high": 17,
-        "middle": 2,
-        "low": 5,
-        "fog": 0
-      },
-      "humidity": {
-        "value": 93.2
-      },
-      "dewPoint": {
-        "value": 2.4
+        "value": 3.2
       },
       "start": "2026-12-20T05:00:00+01:00",
       "end": "2026-12-20T06:00:00+01:00"
     },
     {
       "symbol": {
-        "n": 1,
-        "clouds": 0,
+        "n": 3,
+        "clouds": 2,
         "precip": 0,
         "var": "Moon",
         "sunup": false
       },
       "symbolCode": {
-        "next1Hour": "clearsky_night",
-        "next6Hours": "lightrainshowers_day",
+        "next1Hour": "partlycloudy_night",
+        "next6Hours": "fog",
         "next12Hours": "lightrainshowers_day"
       },
       "precipitation": {
         "value": 0
       },
       "temperature": {
-        "value": 2.8
+        "value": 3.2
       },
       "wind": {
-        "direction": 254,
-        "speed": 1
+        "direction": 262,
+        "speed": 0.9
       },
       "feelsLike": {
-        "value": 2.8
+        "value": 3.2
       },
       "pressure": {
-        "value": 995
+        "value": 996
       },
       "uvIndex": {
         "value": 0
       },
       "cloudCover": {
-        "value": 7,
-        "high": 2,
-        "middle": 0,
-        "low": 5,
-        "fog": 0
+        "value": 52,
+        "high": 25,
+        "middle": 22,
+        "low": 19,
+        "fog": 12
       },
       "humidity": {
-        "value": 93.4
+        "value": 96.9
       },
       "dewPoint": {
-        "value": 1.7
+        "value": 2.6
       },
       "start": "2026-12-20T06:00:00+01:00",
       "end": "2026-12-20T07:00:00+01:00"
     },
     {
       "symbol": {
-        "n": 2,
-        "clouds": 1,
+        "n": 15,
+        "clouds": 3,
         "precip": 0,
-        "var": "Moon",
         "sunup": false
       },
       "symbolCode": {
-        "next1Hour": "fair_night",
-        "next6Hours": "rain",
-        "next12Hours": "lightrain"
+        "next1Hour": "fog",
+        "next6Hours": "partlycloudy_day",
+        "next12Hours": "lightrainshowers_day"
       },
       "precipitation": {
         "value": 0
       },
       "temperature": {
-        "value": 2.6
+        "value": 2.1
       },
       "wind": {
-        "direction": 228,
-        "speed": 1.2
+        "direction": 239,
+        "speed": 1.1
       },
       "feelsLike": {
-        "value": 2.6
+        "value": 2.1
       },
       "pressure": {
-        "value": 996
+        "value": 997
       },
       "uvIndex": {
         "value": 0
       },
       "cloudCover": {
-        "value": 23,
-        "high": 0,
-        "middle": 1,
-        "low": 23,
-        "fog": 21
+        "value": 82,
+        "high": 3,
+        "middle": 5,
+        "low": 81,
+        "fog": 69
       },
       "humidity": {
-        "value": 91.8
+        "value": 97.5
       },
       "dewPoint": {
-        "value": 1.2
+        "value": 1.6
       },
       "start": "2026-12-20T07:00:00+01:00",
       "end": "2026-12-20T08:00:00+01:00"
     },
     {
       "symbol": {
-        "n": 3,
-        "clouds": 2,
+        "n": 15,
+        "clouds": 3,
         "precip": 0,
-        "var": "Sun",
         "sunup": false
       },
       "symbolCode": {
-        "next1Hour": "partlycloudy_day",
-        "next6Hours": "rain",
-        "next12Hours": "lightrain"
+        "next1Hour": "fog",
+        "next6Hours": "partlycloudy_day",
+        "next12Hours": "lightrainshowers_day"
       },
       "precipitation": {
         "value": 0
       },
       "temperature": {
-        "value": 2.5
+        "value": 1.4
       },
       "wind": {
-        "direction": 280,
+        "direction": 247,
         "speed": 1.1
       },
       "feelsLike": {
-        "value": 2.5
+        "value": 1.4
       },
       "pressure": {
-        "value": 996
+        "value": 997
       },
       "uvIndex": {
         "value": 0
       },
       "cloudCover": {
-        "value": 85,
-        "high": 9,
-        "middle": 77,
-        "low": 52,
-        "fog": 21
+        "value": 79,
+        "high": 0,
+        "middle": 0,
+        "low": 79,
+        "fog": 76
       },
       "humidity": {
-        "value": 90.6
+        "value": 98
       },
       "dewPoint": {
         "value": 1
@@ -1205,77 +770,75 @@
     },
     {
       "symbol": {
-        "n": 46,
+        "n": 15,
         "clouds": 3,
-        "precipPhase": "Rain",
-        "precip": 1,
+        "precip": 0,
         "sunup": false
       },
       "symbolCode": {
-        "next1Hour": "lightrain",
-        "next6Hours": "rain",
-        "next12Hours": "lightrain"
+        "next1Hour": "fog",
+        "next6Hours": "lightrainshowers_day",
+        "next12Hours": "lightrainshowers_day"
       },
       "precipitation": {
-        "value": 0.2
+        "value": 0
       },
       "temperature": {
-        "value": 3.3
+        "value": 1.4
       },
       "wind": {
-        "direction": 288,
-        "speed": 1.1
+        "direction": 253,
+        "speed": 1.6
       },
       "feelsLike": {
-        "value": 3.3
+        "value": 0
       },
       "pressure": {
-        "value": 996
+        "value": 997
       },
       "uvIndex": {
         "value": 0.1
       },
       "cloudCover": {
-        "value": 100,
-        "high": 52,
-        "middle": 100,
-        "low": 52,
-        "fog": 21
+        "value": 92,
+        "high": 0,
+        "middle": 59,
+        "low": 88,
+        "fog": 73
       },
       "humidity": {
-        "value": 90.5
+        "value": 97.3
       },
       "dewPoint": {
-        "value": 1.8
+        "value": 0.9
       },
       "start": "2026-12-20T09:00:00+01:00",
       "end": "2026-12-20T10:00:00+01:00"
     },
     {
       "symbol": {
-        "n": 46,
+        "n": 15,
         "clouds": 3,
-        "precipPhase": "Rain",
-        "precip": 1,
+        "precip": 0,
         "sunup": false
       },
       "symbolCode": {
-        "next1Hour": "lightrain",
-        "next6Hours": "rain",
-        "next12Hours": "rain"
+        "next1Hour": "fog",
+        "next6Hours": "lightrainshowers_day",
+        "next12Hours": "lightrainshowers_day"
       },
       "precipitation": {
-        "value": 0.4
+        "value": 0
       },
       "temperature": {
-        "value": 4.3
+        "value": 3.4
       },
       "wind": {
-        "direction": 282,
-        "speed": 1.3
+        "direction": 262,
+        "speed": 2
       },
       "feelsLike": {
-        "value": 4.3
+        "value": 1
       },
       "pressure": {
         "value": 997
@@ -1284,258 +847,20 @@
         "value": 0.3
       },
       "cloudCover": {
-        "value": 96,
-        "high": 50,
-        "middle": 92,
-        "low": 34,
-        "fog": 20
+        "value": 73,
+        "high": 2,
+        "middle": 56,
+        "low": 63,
+        "fog": 33
       },
       "humidity": {
-        "value": 90
+        "value": 96.6
       },
       "dewPoint": {
-        "value": 2.7
+        "value": 2.8
       },
       "start": "2026-12-20T10:00:00+01:00",
       "end": "2026-12-20T11:00:00+01:00"
-    },
-    {
-      "symbol": {
-        "n": 10,
-        "clouds": 3,
-        "precipPhase": "Rain",
-        "precip": 3,
-        "sunup": false
-      },
-      "symbolCode": {
-        "next1Hour": "heavyrain",
-        "next6Hours": "rain",
-        "next12Hours": "rain"
-      },
-      "precipitation": {
-        "value": 1.1
-      },
-      "temperature": {
-        "value": 4.9
-      },
-      "wind": {
-        "direction": 238,
-        "speed": 1.2
-      },
-      "feelsLike": {
-        "value": 4.9
-      },
-      "pressure": {
-        "value": 998
-      },
-      "uvIndex": {
-        "value": 0.6
-      },
-      "cloudCover": {
-        "value": 97,
-        "high": 69,
-        "middle": 95,
-        "low": 16,
-        "fog": 0
-      },
-      "humidity": {
-        "value": 88.4
-      },
-      "dewPoint": {
-        "value": 3
-      },
-      "start": "2026-12-20T11:00:00+01:00",
-      "end": "2026-12-20T12:00:00+01:00"
-    },
-    {
-      "symbol": {
-        "n": 10,
-        "clouds": 3,
-        "precipPhase": "Rain",
-        "precip": 3,
-        "sunup": false
-      },
-      "symbolCode": {
-        "next1Hour": "heavyrain",
-        "next6Hours": "rainshowers_day",
-        "next12Hours": "rain"
-      },
-      "precipitation": {
-        "value": 1.3
-      },
-      "temperature": {
-        "value": 5.6
-      },
-      "wind": {
-        "direction": 197,
-        "speed": 2.6
-      },
-      "feelsLike": {
-        "value": 4
-      },
-      "pressure": {
-        "value": 998
-      },
-      "uvIndex": {
-        "value": 0.8
-      },
-      "cloudCover": {
-        "value": 100,
-        "high": 78,
-        "middle": 100,
-        "low": 50,
-        "fog": 0
-      },
-      "humidity": {
-        "value": 91.4
-      },
-      "dewPoint": {
-        "value": 4.2
-      },
-      "start": "2026-12-20T12:00:00+01:00",
-      "end": "2026-12-20T13:00:00+01:00"
-    },
-    {
-      "symbol": {
-        "n": 9,
-        "clouds": 3,
-        "precipPhase": "Rain",
-        "precip": 2,
-        "sunup": false
-      },
-      "symbolCode": {
-        "next1Hour": "rain",
-        "next6Hours": "lightrainshowers_day",
-        "next12Hours": "lightrain"
-      },
-      "precipitation": {
-        "value": 0.4
-      },
-      "temperature": {
-        "value": 5.2
-      },
-      "wind": {
-        "direction": 190,
-        "speed": 3.5
-      },
-      "feelsLike": {
-        "value": 2
-      },
-      "pressure": {
-        "value": 998
-      },
-      "uvIndex": {
-        "value": 0.8
-      },
-      "cloudCover": {
-        "value": 98,
-        "high": 69,
-        "middle": 98,
-        "low": 46,
-        "fog": 0
-      },
-      "humidity": {
-        "value": 92.8
-      },
-      "dewPoint": {
-        "value": 4
-      },
-      "start": "2026-12-20T13:00:00+01:00",
-      "end": "2026-12-20T14:00:00+01:00"
-    },
-    {
-      "symbol": {
-        "n": 4,
-        "clouds": 3,
-        "precip": 0,
-        "sunup": false
-      },
-      "symbolCode": {
-        "next1Hour": "cloudy",
-        "next6Hours": "lightrainshowers_day",
-        "next12Hours": "lightrain"
-      },
-      "precipitation": {
-        "value": 0
-      },
-      "temperature": {
-        "value": 5.1
-      },
-      "wind": {
-        "direction": 194,
-        "speed": 3
-      },
-      "feelsLike": {
-        "value": 3
-      },
-      "pressure": {
-        "value": 998
-      },
-      "uvIndex": {
-        "value": 0.6
-      },
-      "cloudCover": {
-        "value": 98,
-        "high": 91,
-        "middle": 92,
-        "low": 49,
-        "fog": 0
-      },
-      "humidity": {
-        "value": 92.6
-      },
-      "dewPoint": {
-        "value": 3.9
-      },
-      "start": "2026-12-20T14:00:00+01:00",
-      "end": "2026-12-20T15:00:00+01:00"
-    },
-    {
-      "symbol": {
-        "n": 4,
-        "clouds": 3,
-        "precip": 0,
-        "sunup": false
-      },
-      "symbolCode": {
-        "next1Hour": "cloudy",
-        "next6Hours": "lightrainshowers_day",
-        "next12Hours": "lightrain"
-      },
-      "precipitation": {
-        "value": 0
-      },
-      "temperature": {
-        "value": 5.9
-      },
-      "wind": {
-        "direction": 211,
-        "speed": 3
-      },
-      "feelsLike": {
-        "value": 4
-      },
-      "pressure": {
-        "value": 998
-      },
-      "uvIndex": {
-        "value": 0.3
-      },
-      "cloudCover": {
-        "value": 96,
-        "high": 92,
-        "middle": 49,
-        "low": 42,
-        "fog": 11
-      },
-      "humidity": {
-        "value": 91.3
-      },
-      "dewPoint": {
-        "value": 4.5
-      },
-      "start": "2026-12-20T15:00:00+01:00",
-      "end": "2026-12-20T16:00:00+01:00"
     },
     {
       "symbol": {
@@ -1547,21 +872,263 @@
       },
       "symbolCode": {
         "next1Hour": "partlycloudy_day",
-        "next6Hours": "rain",
-        "next12Hours": "rain"
+        "next6Hours": "lightrainshowers_day",
+        "next12Hours": "lightrainshowers_day"
       },
       "precipitation": {
         "value": 0
       },
       "temperature": {
-        "value": 5.7
+        "value": 5.2
       },
       "wind": {
-        "direction": 236,
-        "speed": 2.5
+        "direction": 262,
+        "speed": 2
       },
       "feelsLike": {
         "value": 4
+      },
+      "pressure": {
+        "value": 998
+      },
+      "uvIndex": {
+        "value": 0.6
+      },
+      "cloudCover": {
+        "value": 54,
+        "high": 5,
+        "middle": 31,
+        "low": 38,
+        "fog": 4
+      },
+      "humidity": {
+        "value": 95
+      },
+      "dewPoint": {
+        "value": 4.4
+      },
+      "start": "2026-12-20T11:00:00+01:00",
+      "end": "2026-12-20T12:00:00+01:00"
+    },
+    {
+      "symbol": {
+        "n": 40,
+        "clouds": 2,
+        "precipPhase": "Rain",
+        "precip": 1,
+        "var": "Sun",
+        "sunup": false
+      },
+      "symbolCode": {
+        "next1Hour": "lightrainshowers_day",
+        "next6Hours": "lightrainshowers_day",
+        "next12Hours": "lightrain"
+      },
+      "precipitation": {
+        "value": 0.2
+      },
+      "temperature": {
+        "value": 6.4
+      },
+      "wind": {
+        "direction": 239,
+        "speed": 2.4
+      },
+      "feelsLike": {
+        "value": 5
+      },
+      "pressure": {
+        "value": 998
+      },
+      "uvIndex": {
+        "value": 0.8
+      },
+      "cloudCover": {
+        "value": 34,
+        "high": 1,
+        "middle": 25,
+        "low": 13,
+        "fog": 1
+      },
+      "humidity": {
+        "value": 90.7
+      },
+      "dewPoint": {
+        "value": 4.9
+      },
+      "start": "2026-12-20T12:00:00+01:00",
+      "end": "2026-12-20T13:00:00+01:00"
+    },
+    {
+      "symbol": {
+        "n": 46,
+        "clouds": 3,
+        "precipPhase": "Rain",
+        "precip": 1,
+        "sunup": false
+      },
+      "symbolCode": {
+        "next1Hour": "lightrain",
+        "next6Hours": "lightrainshowers_day",
+        "next12Hours": "lightrain"
+      },
+      "precipitation": {
+        "value": 0.2
+      },
+      "temperature": {
+        "value": 7.7
+      },
+      "wind": {
+        "direction": 222,
+        "speed": 3.2
+      },
+      "feelsLike": {
+        "value": 6
+      },
+      "pressure": {
+        "value": 997
+      },
+      "uvIndex": {
+        "value": 0.8
+      },
+      "cloudCover": {
+        "value": 98,
+        "high": 8,
+        "middle": 98,
+        "low": 9,
+        "fog": 0
+      },
+      "humidity": {
+        "value": 83.4
+      },
+      "dewPoint": {
+        "value": 5
+      },
+      "start": "2026-12-20T13:00:00+01:00",
+      "end": "2026-12-20T14:00:00+01:00"
+    },
+    {
+      "symbol": {
+        "n": 40,
+        "clouds": 2,
+        "precipPhase": "Rain",
+        "precip": 1,
+        "var": "Sun",
+        "sunup": false
+      },
+      "symbolCode": {
+        "next1Hour": "lightrainshowers_day",
+        "next6Hours": "lightrain",
+        "next12Hours": "lightrain"
+      },
+      "precipitation": {
+        "value": 0.1
+      },
+      "temperature": {
+        "value": 7.3
+      },
+      "wind": {
+        "direction": 207,
+        "speed": 3.2
+      },
+      "feelsLike": {
+        "value": 5
+      },
+      "pressure": {
+        "value": 998
+      },
+      "uvIndex": {
+        "value": 0.6
+      },
+      "cloudCover": {
+        "value": 73,
+        "high": 48,
+        "middle": 56,
+        "low": 16,
+        "fog": 0
+      },
+      "humidity": {
+        "value": 82.3
+      },
+      "dewPoint": {
+        "value": 4.4
+      },
+      "start": "2026-12-20T14:00:00+01:00",
+      "end": "2026-12-20T15:00:00+01:00"
+    },
+    {
+      "symbol": {
+        "n": 46,
+        "clouds": 3,
+        "precipPhase": "Rain",
+        "precip": 1,
+        "sunup": false
+      },
+      "symbolCode": {
+        "next1Hour": "lightrain",
+        "next6Hours": "lightrainshowers_day",
+        "next12Hours": "lightrain"
+      },
+      "precipitation": {
+        "value": 0.3
+      },
+      "temperature": {
+        "value": 6.7
+      },
+      "wind": {
+        "direction": 199,
+        "speed": 3.9
+      },
+      "feelsLike": {
+        "value": 4
+      },
+      "pressure": {
+        "value": 998
+      },
+      "uvIndex": {
+        "value": 0.3
+      },
+      "cloudCover": {
+        "value": 99,
+        "high": 95,
+        "middle": 92,
+        "low": 41,
+        "fog": 0
+      },
+      "humidity": {
+        "value": 82.9
+      },
+      "dewPoint": {
+        "value": 3.9
+      },
+      "start": "2026-12-20T15:00:00+01:00",
+      "end": "2026-12-20T16:00:00+01:00"
+    },
+    {
+      "symbol": {
+        "n": 46,
+        "clouds": 3,
+        "precipPhase": "Rain",
+        "precip": 1,
+        "sunup": false
+      },
+      "symbolCode": {
+        "next1Hour": "lightrain",
+        "next6Hours": "lightrainshowers_night",
+        "next12Hours": "lightrain"
+      },
+      "precipitation": {
+        "value": 0.2
+      },
+      "temperature": {
+        "value": 6
+      },
+      "wind": {
+        "direction": 198,
+        "speed": 4.1
+      },
+      "feelsLike": {
+        "value": 3
       },
       "pressure": {
         "value": 999
@@ -1570,44 +1137,42 @@
         "value": 0.1
       },
       "cloudCover": {
-        "value": 61,
-        "high": 23,
-        "middle": 28,
-        "low": 35,
-        "fog": 5
+        "value": 90,
+        "high": 9,
+        "middle": 85,
+        "low": 65,
+        "fog": 0
       },
       "humidity": {
-        "value": 91
+        "value": 90.7
       },
       "dewPoint": {
-        "value": 4.3
+        "value": 4.5
       },
       "start": "2026-12-20T16:00:00+01:00",
       "end": "2026-12-20T17:00:00+01:00"
     },
     {
       "symbol": {
-        "n": 5,
-        "clouds": 2,
-        "precipPhase": "Rain",
-        "precip": 2,
-        "var": "Moon",
+        "n": 4,
+        "clouds": 3,
+        "precip": 0,
         "sunup": false
       },
       "symbolCode": {
-        "next1Hour": "rainshowers_night",
-        "next6Hours": "rain",
-        "next12Hours": "rain"
+        "next1Hour": "cloudy",
+        "next6Hours": "lightrain",
+        "next12Hours": "lightrain"
       },
       "precipitation": {
-        "value": 0.9
+        "value": 0
       },
       "temperature": {
-        "value": 4.4
+        "value": 5.6
       },
       "wind": {
-        "direction": 242,
-        "speed": 2.1
+        "direction": 202,
+        "speed": 3.6
       },
       "feelsLike": {
         "value": 3
@@ -1619,43 +1184,92 @@
         "value": 0
       },
       "cloudCover": {
-        "value": 66,
-        "high": 0,
-        "middle": 53,
-        "low": 35,
-        "fog": 4
+        "value": 90,
+        "high": 13,
+        "middle": 72,
+        "low": 66,
+        "fog": 0
       },
       "humidity": {
-        "value": 91.4
+        "value": 91.9
       },
       "dewPoint": {
-        "value": 3
+        "value": 4.3
       },
       "start": "2026-12-20T17:00:00+01:00",
       "end": "2026-12-20T18:00:00+01:00"
     },
     {
       "symbol": {
-        "n": 46,
-        "clouds": 3,
-        "precipPhase": "Rain",
-        "precip": 1,
+        "n": 3,
+        "clouds": 2,
+        "precip": 0,
+        "var": "Moon",
         "sunup": false
       },
       "symbolCode": {
-        "next1Hour": "lightrain",
-        "next6Hours": "rain",
-        "next12Hours": "rain"
+        "next1Hour": "partlycloudy_night",
+        "next6Hours": "lightrain",
+        "next12Hours": "lightrain"
       },
       "precipitation": {
-        "value": 0.2
+        "value": 0
       },
       "temperature": {
-        "value": 4.1
+        "value": 5.4
       },
       "wind": {
-        "direction": 229,
-        "speed": 2.2
+        "direction": 206,
+        "speed": 3
+      },
+      "feelsLike": {
+        "value": 3
+      },
+      "pressure": {
+        "value": 1001
+      },
+      "uvIndex": {
+        "value": 0
+      },
+      "cloudCover": {
+        "value": 66,
+        "high": 4,
+        "middle": 32,
+        "low": 58,
+        "fog": 1
+      },
+      "humidity": {
+        "value": 92.3
+      },
+      "dewPoint": {
+        "value": 4.2
+      },
+      "start": "2026-12-20T18:00:00+01:00",
+      "end": "2026-12-20T19:00:00+01:00"
+    },
+    {
+      "symbol": {
+        "n": 40,
+        "clouds": 2,
+        "precipPhase": "Rain",
+        "precip": 1,
+        "var": "Moon",
+        "sunup": false
+      },
+      "symbolCode": {
+        "next1Hour": "lightrainshowers_night",
+        "next6Hours": "lightrain",
+        "next12Hours": "lightrain"
+      },
+      "precipitation": {
+        "value": 0.3
+      },
+      "temperature": {
+        "value": 4.9
+      },
+      "wind": {
+        "direction": 212,
+        "speed": 3.1
       },
       "feelsLike": {
         "value": 2
@@ -1667,65 +1281,17 @@
         "value": 0
       },
       "cloudCover": {
-        "value": 88,
-        "high": 15,
-        "middle": 84,
-        "low": 64,
-        "fog": 1
+        "value": 78,
+        "high": 9,
+        "middle": 68,
+        "low": 51,
+        "fog": 4
       },
       "humidity": {
-        "value": 92.4
+        "value": 91.9
       },
       "dewPoint": {
-        "value": 2.9
-      },
-      "start": "2026-12-20T18:00:00+01:00",
-      "end": "2026-12-20T19:00:00+01:00"
-    },
-    {
-      "symbol": {
-        "n": 46,
-        "clouds": 3,
-        "precipPhase": "Rain",
-        "precip": 1,
-        "sunup": false
-      },
-      "symbolCode": {
-        "next1Hour": "lightrain",
-        "next6Hours": "rain",
-        "next12Hours": "rain"
-      },
-      "precipitation": {
-        "value": 0.2
-      },
-      "temperature": {
-        "value": 4.8
-      },
-      "wind": {
-        "direction": 209,
-        "speed": 3.7
-      },
-      "feelsLike": {
-        "value": 2
-      },
-      "pressure": {
-        "value": 1002
-      },
-      "uvIndex": {
-        "value": 0
-      },
-      "cloudCover": {
-        "value": 99,
-        "high": 63,
-        "middle": 98,
-        "low": 77,
-        "fog": 0
-      },
-      "humidity": {
-        "value": 93.1
-      },
-      "dewPoint": {
-        "value": 3.7
+        "value": 3.6
       },
       "start": "2026-12-20T19:00:00+01:00",
       "end": "2026-12-20T20:00:00+01:00"
@@ -1744,33 +1310,33 @@
         "next12Hours": "rain"
       },
       "precipitation": {
-        "value": 0.3
+        "value": 0.2
       },
       "temperature": {
-        "value": 5
+        "value": 5.2
       },
       "wind": {
-        "direction": 201,
-        "speed": 4
+        "direction": 212,
+        "speed": 4.4
       },
       "feelsLike": {
         "value": 2
       },
       "pressure": {
-        "value": 1003
+        "value": 1002
       },
       "uvIndex": {
         "value": 0
       },
       "cloudCover": {
-        "value": 95,
-        "high": 5,
-        "middle": 78,
-        "low": 84,
-        "fog": 7
+        "value": 97,
+        "high": 10,
+        "middle": 88,
+        "low": 85,
+        "fog": 6
       },
       "humidity": {
-        "value": 93.8
+        "value": 92.3
       },
       "dewPoint": {
         "value": 4
@@ -1780,26 +1346,27 @@
     },
     {
       "symbol": {
-        "n": 10,
-        "clouds": 3,
+        "n": 5,
+        "clouds": 2,
         "precipPhase": "Rain",
-        "precip": 3,
+        "precip": 2,
+        "var": "Moon",
         "sunup": false
       },
       "symbolCode": {
-        "next1Hour": "heavyrain",
+        "next1Hour": "rainshowers_night",
         "next6Hours": "rain",
         "next12Hours": "rain"
       },
       "precipitation": {
-        "value": 1.2
+        "value": 0.4
       },
       "temperature": {
-        "value": 4.7
+        "value": 4.9
       },
       "wind": {
-        "direction": 206,
-        "speed": 3.9
+        "direction": 204,
+        "speed": 4.1
       },
       "feelsLike": {
         "value": 2
@@ -1811,43 +1378,43 @@
         "value": 0
       },
       "cloudCover": {
-        "value": 94,
-        "high": 0,
-        "middle": 59,
-        "low": 90,
-        "fog": 13
+        "value": 86,
+        "high": 33,
+        "middle": 52,
+        "low": 71,
+        "fog": 11
       },
       "humidity": {
-        "value": 94.2
+        "value": 93.8
       },
       "dewPoint": {
-        "value": 3.7
+        "value": 3.9
       },
       "start": "2026-12-20T21:00:00+01:00",
       "end": "2026-12-20T22:00:00+01:00"
     },
     {
       "symbol": {
-        "n": 10,
+        "n": 9,
         "clouds": 3,
         "precipPhase": "Rain",
-        "precip": 3,
+        "precip": 2,
         "sunup": false
       },
       "symbolCode": {
-        "next1Hour": "heavyrain",
+        "next1Hour": "rain",
         "next6Hours": "rain",
-        "next12Hours": "rain"
+        "next12Hours": "lightrain"
       },
       "precipitation": {
-        "value": 1.7
+        "value": 0.5
       },
       "temperature": {
-        "value": 4.5
+        "value": 4.6
       },
       "wind": {
-        "direction": 211,
-        "speed": 4.1
+        "direction": 207,
+        "speed": 3.8
       },
       "feelsLike": {
         "value": 1
@@ -1860,42 +1427,42 @@
       },
       "cloudCover": {
         "value": 98,
-        "high": 3,
-        "middle": 89,
-        "low": 94,
-        "fog": 15
+        "high": 34,
+        "middle": 64,
+        "low": 93,
+        "fog": 19
       },
       "humidity": {
-        "value": 94.1
+        "value": 94.9
       },
       "dewPoint": {
-        "value": 3.5
+        "value": 3.7
       },
       "start": "2026-12-20T22:00:00+01:00",
       "end": "2026-12-20T23:00:00+01:00"
     },
     {
       "symbol": {
-        "n": 46,
+        "n": 9,
         "clouds": 3,
         "precipPhase": "Rain",
-        "precip": 1,
+        "precip": 2,
         "sunup": false
       },
       "symbolCode": {
-        "next1Hour": "lightrain",
+        "next1Hour": "rain",
         "next6Hours": "rain",
-        "next12Hours": "rain"
+        "next12Hours": "lightrain"
       },
       "precipitation": {
-        "value": 0.4
+        "value": 0.5
       },
       "temperature": {
-        "value": 4.4
+        "value": 4.5
       },
       "wind": {
         "direction": 211,
-        "speed": 4.2
+        "speed": 3.8
       },
       "feelsLike": {
         "value": 1
@@ -1907,17 +1474,17 @@
         "value": 0
       },
       "cloudCover": {
-        "value": 100,
-        "high": 13,
-        "middle": 89,
-        "low": 100,
-        "fog": 3
+        "value": 95,
+        "high": 11,
+        "middle": 84,
+        "low": 85,
+        "fog": 20
       },
       "humidity": {
-        "value": 95.2
+        "value": 95.7
       },
       "dewPoint": {
-        "value": 3.6
+        "value": 3.8
       },
       "start": "2026-12-20T23:00:00+01:00",
       "end": "2026-12-21T00:00:00+01:00"
@@ -1932,91 +1499,43 @@
       },
       "symbolCode": {
         "next1Hour": "lightrain",
-        "next6Hours": "heavyrain",
-        "next12Hours": "rain"
+        "next6Hours": "rain",
+        "next12Hours": "lightrain"
       },
       "precipitation": {
-        "value": 0.3
+        "value": 0.1
       },
       "temperature": {
-        "value": 4.6
+        "value": 4.3
       },
       "wind": {
-        "direction": 208,
-        "speed": 3.7
-      },
-      "feelsLike": {
-        "value": 2
-      },
-      "pressure": {
-        "value": 1006
-      },
-      "uvIndex": {
-        "value": 0
-      },
-      "cloudCover": {
-        "value": 97,
-        "high": 1,
-        "middle": 75,
-        "low": 97,
-        "fog": 11
-      },
-      "humidity": {
-        "value": 94.9
-      },
-      "dewPoint": {
-        "value": 3.7
-      },
-      "start": "2026-12-21T00:00:00+01:00",
-      "end": "2026-12-21T01:00:00+01:00"
-    },
-    {
-      "symbol": {
-        "n": 46,
-        "clouds": 3,
-        "precipPhase": "Rain",
-        "precip": 1,
-        "sunup": false
-      },
-      "symbolCode": {
-        "next1Hour": "lightrain",
-        "next6Hours": "heavyrain",
-        "next12Hours": "rain"
-      },
-      "precipitation": {
-        "value": 0.2
-      },
-      "temperature": {
-        "value": 4.6
-      },
-      "wind": {
-        "direction": 209,
+        "direction": 212,
         "speed": 3.5
       },
       "feelsLike": {
-        "value": 2
+        "value": 1
       },
       "pressure": {
-        "value": 1006
+        "value": 1005
       },
       "uvIndex": {
         "value": 0
       },
       "cloudCover": {
-        "value": 90,
-        "high": 27,
-        "middle": 31,
-        "low": 84,
-        "fog": 14
+        "value": 98,
+        "high": 54,
+        "middle": 59,
+        "low": 88,
+        "fog": 9
       },
       "humidity": {
-        "value": 95.1
+        "value": 96.2
       },
       "dewPoint": {
-        "value": 3.8
+        "value": 3.6
       },
-      "start": "2026-12-21T01:00:00+01:00",
-      "end": "2026-12-21T02:00:00+01:00"
+      "start": "2026-12-21T00:00:00+01:00",
+      "end": "2026-12-21T01:00:00+01:00"
     },
     {
       "symbol": {
@@ -2028,139 +1547,43 @@
       },
       "symbolCode": {
         "next1Hour": "rain",
-        "next6Hours": "heavyrain",
-        "next12Hours": "lightrain"
-      },
-      "precipitation": {
-        "value": 1
-      },
-      "temperature": {
-        "value": 4.2
-      },
-      "wind": {
-        "direction": 208,
-        "speed": 3.1
-      },
-      "feelsLike": {
-        "value": 1
-      },
-      "pressure": {
-        "value": 1007
-      },
-      "uvIndex": {
-        "value": 0
-      },
-      "cloudCover": {
-        "value": 92,
-        "high": 26,
-        "middle": 59,
-        "low": 88,
-        "fog": 6
-      },
-      "humidity": {
-        "value": 95.5
-      },
-      "dewPoint": {
-        "value": 3.4
-      },
-      "start": "2026-12-21T02:00:00+01:00",
-      "end": "2026-12-21T03:00:00+01:00"
-    },
-    {
-      "symbol": {
-        "n": 10,
-        "clouds": 3,
-        "precipPhase": "Rain",
-        "precip": 3,
-        "sunup": false
-      },
-      "symbolCode": {
-        "next1Hour": "heavyrain",
-        "next6Hours": "heavyrain",
-        "next12Hours": "lightrain"
-      },
-      "precipitation": {
-        "value": 2.5
-      },
-      "temperature": {
-        "value": 4.1
-      },
-      "wind": {
-        "direction": 220,
-        "speed": 2.9
-      },
-      "feelsLike": {
-        "value": 1
-      },
-      "pressure": {
-        "value": 1007
-      },
-      "uvIndex": {
-        "value": 0
-      },
-      "cloudCover": {
-        "value": 98,
-        "high": 43,
-        "middle": 97,
-        "low": 85,
-        "fog": 11
-      },
-      "humidity": {
-        "value": 96
-      },
-      "dewPoint": {
-        "value": 3.4
-      },
-      "start": "2026-12-21T03:00:00+01:00",
-      "end": "2026-12-21T04:00:00+01:00"
-    },
-    {
-      "symbol": {
-        "n": 10,
-        "clouds": 3,
-        "precipPhase": "Rain",
-        "precip": 3,
-        "sunup": false
-      },
-      "symbolCode": {
-        "next1Hour": "heavyrain",
         "next6Hours": "rain",
         "next12Hours": "lightrain"
       },
       "precipitation": {
-        "value": 1.5
+        "value": 0.8
       },
       "temperature": {
-        "value": 3.6
+        "value": 4.6
       },
       "wind": {
-        "direction": 227,
-        "speed": 3.1
+        "direction": 201,
+        "speed": 3.8
       },
       "feelsLike": {
         "value": 1
       },
       "pressure": {
-        "value": 1008
+        "value": 1006
       },
       "uvIndex": {
         "value": 0
       },
       "cloudCover": {
         "value": 100,
-        "high": 35,
-        "middle": 100,
-        "low": 100,
-        "fog": 44
+        "high": 96,
+        "middle": 82,
+        "low": 91,
+        "fog": 1
       },
       "humidity": {
-        "value": 97.8
+        "value": 96.3
       },
       "dewPoint": {
-        "value": 3.2
+        "value": 4
       },
-      "start": "2026-12-21T04:00:00+01:00",
-      "end": "2026-12-21T05:00:00+01:00"
+      "start": "2026-12-21T01:00:00+01:00",
+      "end": "2026-12-21T02:00:00+01:00"
     },
     {
       "symbol": {
@@ -2179,36 +1602,84 @@
         "value": 1.2
       },
       "temperature": {
-        "value": 3.6
+        "value": 4.5
       },
       "wind": {
-        "direction": 216,
-        "speed": 3.3
+        "direction": 210,
+        "speed": 3.7
       },
       "feelsLike": {
         "value": 1
       },
       "pressure": {
-        "value": 1008
+        "value": 1006
       },
       "uvIndex": {
         "value": 0
       },
       "cloudCover": {
         "value": 100,
-        "high": 83,
+        "high": 90,
         "middle": 100,
-        "low": 100,
-        "fog": 47
+        "low": 96,
+        "fog": 4
       },
       "humidity": {
-        "value": 98
+        "value": 96.4
       },
       "dewPoint": {
-        "value": 3.2
+        "value": 3.9
       },
-      "start": "2026-12-21T05:00:00+01:00",
-      "end": "2026-12-21T06:00:00+01:00"
+      "start": "2026-12-21T02:00:00+01:00",
+      "end": "2026-12-21T03:00:00+01:00"
+    },
+    {
+      "symbol": {
+        "n": 10,
+        "clouds": 3,
+        "precipPhase": "Rain",
+        "precip": 3,
+        "sunup": false
+      },
+      "symbolCode": {
+        "next1Hour": "heavyrain",
+        "next6Hours": "rain",
+        "next12Hours": "lightrain"
+      },
+      "precipitation": {
+        "value": 1.4
+      },
+      "temperature": {
+        "value": 4.3
+      },
+      "wind": {
+        "direction": 214,
+        "speed": 4.1
+      },
+      "feelsLike": {
+        "value": 1
+      },
+      "pressure": {
+        "value": 1007
+      },
+      "uvIndex": {
+        "value": 0
+      },
+      "cloudCover": {
+        "value": 100,
+        "high": 16,
+        "middle": 94,
+        "low": 99,
+        "fog": 7
+      },
+      "humidity": {
+        "value": 96.8
+      },
+      "dewPoint": {
+        "value": 3.7
+      },
+      "start": "2026-12-21T03:00:00+01:00",
+      "end": "2026-12-21T04:00:00+01:00"
     },
     {
       "symbol": {
@@ -2224,39 +1695,39 @@
         "next12Hours": "lightrain"
       },
       "precipitation": {
-        "value": 1.5
+        "value": 1.1
       },
       "temperature": {
-        "value": 3.4
+        "value": 3.7
       },
       "wind": {
-        "direction": 220,
-        "speed": 2.9
+        "direction": 211,
+        "speed": 3.9
       },
       "feelsLike": {
-        "value": 1
+        "value": 0
       },
       "pressure": {
-        "value": 1008
+        "value": 1007
       },
       "uvIndex": {
         "value": 0
       },
       "cloudCover": {
         "value": 100,
-        "high": 98,
-        "middle": 99,
-        "low": 100,
-        "fog": 45
+        "high": 1,
+        "middle": 98,
+        "low": 99,
+        "fog": 48
       },
       "humidity": {
-        "value": 98.1
+        "value": 97.6
       },
       "dewPoint": {
-        "value": 3
+        "value": 3.2
       },
-      "start": "2026-12-21T06:00:00+01:00",
-      "end": "2026-12-21T07:00:00+01:00"
+      "start": "2026-12-21T04:00:00+01:00",
+      "end": "2026-12-21T05:00:00+01:00"
     },
     {
       "symbol": {
@@ -2272,39 +1743,87 @@
         "next12Hours": "lightrain"
       },
       "precipitation": {
-        "value": 0.6
+        "value": 0.5
       },
       "temperature": {
-        "value": 3.3
+        "value": 3.2
       },
       "wind": {
-        "direction": 220,
-        "speed": 2.8
+        "direction": 219,
+        "speed": 3.4
       },
       "feelsLike": {
-        "value": 1
+        "value": 0
       },
       "pressure": {
-        "value": 1009
+        "value": 1008
       },
       "uvIndex": {
         "value": 0
       },
       "cloudCover": {
         "value": 100,
-        "high": 60,
-        "middle": 100,
-        "low": 100,
-        "fog": 46
+        "high": 12,
+        "middle": 91,
+        "low": 99,
+        "fog": 50
       },
       "humidity": {
-        "value": 98.1
+        "value": 97.9
       },
       "dewPoint": {
-        "value": 2.9
+        "value": 2.8
       },
-      "start": "2026-12-21T07:00:00+01:00",
-      "end": "2026-12-21T08:00:00+01:00"
+      "start": "2026-12-21T05:00:00+01:00",
+      "end": "2026-12-21T06:00:00+01:00"
+    },
+    {
+      "symbol": {
+        "n": 9,
+        "clouds": 3,
+        "precipPhase": "Rain",
+        "precip": 2,
+        "sunup": false
+      },
+      "symbolCode": {
+        "next1Hour": "rain",
+        "next6Hours": "lightrain",
+        "next12Hours": "lightrain"
+      },
+      "precipitation": {
+        "value": 0.4
+      },
+      "temperature": {
+        "value": 3.2
+      },
+      "wind": {
+        "direction": 220,
+        "speed": 3.1
+      },
+      "feelsLike": {
+        "value": 0
+      },
+      "pressure": {
+        "value": 1008
+      },
+      "uvIndex": {
+        "value": 0
+      },
+      "cloudCover": {
+        "value": 98,
+        "high": 54,
+        "middle": 80,
+        "low": 90,
+        "fog": 2
+      },
+      "humidity": {
+        "value": 97.2
+      },
+      "dewPoint": {
+        "value": 2.7
+      },
+      "start": "2026-12-21T06:00:00+01:00",
+      "end": "2026-12-21T07:00:00+01:00"
     },
     {
       "symbol": {
@@ -2316,21 +1835,68 @@
       },
       "symbolCode": {
         "next1Hour": "lightrain",
-        "next6Hours": "partlycloudy_day",
-        "next12Hours": "lightrain"
+        "next6Hours": "cloudy",
+        "next12Hours": "cloudy"
       },
       "precipitation": {
-        "value": 0.1
+        "value": 0.3
       },
       "temperature": {
-        "value": 3.3
+        "value": 3.1
       },
       "wind": {
-        "direction": 227,
-        "speed": 2.6
+        "direction": 220,
+        "speed": 2.7
       },
       "feelsLike": {
-        "value": 1
+        "value": 0
+      },
+      "pressure": {
+        "value": 1009
+      },
+      "uvIndex": {
+        "value": 0
+      },
+      "cloudCover": {
+        "value": 95,
+        "high": 51,
+        "middle": 66,
+        "low": 78,
+        "fog": 6
+      },
+      "humidity": {
+        "value": 97.3
+      },
+      "dewPoint": {
+        "value": 2.6
+      },
+      "start": "2026-12-21T07:00:00+01:00",
+      "end": "2026-12-21T08:00:00+01:00"
+    },
+    {
+      "symbol": {
+        "n": 4,
+        "clouds": 3,
+        "precip": 0,
+        "sunup": false
+      },
+      "symbolCode": {
+        "next1Hour": "cloudy",
+        "next6Hours": "cloudy",
+        "next12Hours": "cloudy"
+      },
+      "precipitation": {
+        "value": 0
+      },
+      "temperature": {
+        "value": 3
+      },
+      "wind": {
+        "direction": 220,
+        "speed": 2.8
+      },
+      "feelsLike": {
+        "value": 0
       },
       "pressure": {
         "value": 1010
@@ -2339,17 +1905,17 @@
         "value": 0
       },
       "cloudCover": {
-        "value": 100,
-        "high": 4,
-        "middle": 82,
-        "low": 100,
-        "fog": 0
+        "value": 92,
+        "high": 34,
+        "middle": 50,
+        "low": 81,
+        "fog": 6
       },
       "humidity": {
-        "value": 96.9
+        "value": 97.4
       },
       "dewPoint": {
-        "value": 2.7
+        "value": 2.5
       },
       "start": "2026-12-21T08:00:00+01:00",
       "end": "2026-12-21T09:00:00+01:00"
@@ -2363,21 +1929,21 @@
       },
       "symbolCode": {
         "next1Hour": "cloudy",
-        "next6Hours": "partlycloudy_day",
-        "next12Hours": "lightrain"
+        "next6Hours": "cloudy",
+        "next12Hours": "cloudy"
       },
       "precipitation": {
         "value": 0
       },
       "temperature": {
-        "value": 3.5
+        "value": 3.1
       },
       "wind": {
         "direction": 226,
         "speed": 2.9
       },
       "feelsLike": {
-        "value": 1
+        "value": 0
       },
       "pressure": {
         "value": 1010
@@ -2386,67 +1952,20 @@
         "value": 0.1
       },
       "cloudCover": {
-        "value": 99,
+        "value": 90,
         "high": 0,
-        "middle": 8,
-        "low": 99,
+        "middle": 54,
+        "low": 84,
         "fog": 0
       },
       "humidity": {
-        "value": 96.2
+        "value": 96.8
       },
       "dewPoint": {
-        "value": 2.8
+        "value": 2.5
       },
       "start": "2026-12-21T09:00:00+01:00",
       "end": "2026-12-21T10:00:00+01:00"
-    },
-    {
-      "symbol": {
-        "n": 4,
-        "clouds": 3,
-        "precip": 0,
-        "sunup": false
-      },
-      "symbolCode": {
-        "next1Hour": "cloudy",
-        "next6Hours": "partlycloudy_day",
-        "next12Hours": "lightrain"
-      },
-      "precipitation": {
-        "value": 0
-      },
-      "temperature": {
-        "value": 3.9
-      },
-      "wind": {
-        "direction": 214,
-        "speed": 2.8
-      },
-      "feelsLike": {
-        "value": 1
-      },
-      "pressure": {
-        "value": 1011
-      },
-      "uvIndex": {
-        "value": 0.3
-      },
-      "cloudCover": {
-        "value": 97,
-        "high": 0,
-        "middle": 20,
-        "low": 96,
-        "fog": 0
-      },
-      "humidity": {
-        "value": 96
-      },
-      "dewPoint": {
-        "value": 3.2
-      },
-      "start": "2026-12-21T10:00:00+01:00",
-      "end": "2026-12-21T11:00:00+01:00"
     },
     {
       "symbol": {
@@ -2458,18 +1977,65 @@
       },
       "symbolCode": {
         "next1Hour": "partlycloudy_day",
-        "next6Hours": "partlycloudy_day",
-        "next12Hours": "lightrain"
+        "next6Hours": "cloudy",
+        "next12Hours": "cloudy"
       },
       "precipitation": {
         "value": 0
       },
       "temperature": {
-        "value": 4.4
+        "value": 3.8
       },
       "wind": {
-        "direction": 212,
-        "speed": 2.8
+        "direction": 220,
+        "speed": 2.7
+      },
+      "feelsLike": {
+        "value": 1
+      },
+      "pressure": {
+        "value": 1010
+      },
+      "uvIndex": {
+        "value": 0.3
+      },
+      "cloudCover": {
+        "value": 80,
+        "high": 0,
+        "middle": 57,
+        "low": 66,
+        "fog": 0
+      },
+      "humidity": {
+        "value": 95.9
+      },
+      "dewPoint": {
+        "value": 3.1
+      },
+      "start": "2026-12-21T10:00:00+01:00",
+      "end": "2026-12-21T11:00:00+01:00"
+    },
+    {
+      "symbol": {
+        "n": 4,
+        "clouds": 3,
+        "precip": 0,
+        "sunup": false
+      },
+      "symbolCode": {
+        "next1Hour": "cloudy",
+        "next6Hours": "cloudy",
+        "next12Hours": "cloudy"
+      },
+      "precipitation": {
+        "value": 0
+      },
+      "temperature": {
+        "value": 4.6
+      },
+      "wind": {
+        "direction": 216,
+        "speed": 2.7
       },
       "feelsLike": {
         "value": 2
@@ -2481,17 +2047,17 @@
         "value": 0.6
       },
       "cloudCover": {
-        "value": 84,
+        "value": 88,
         "high": 0,
-        "middle": 20,
-        "low": 82,
-        "fog": 1
+        "middle": 52,
+        "low": 81,
+        "fog": 0
       },
       "humidity": {
-        "value": 94.3
+        "value": 94.1
       },
       "dewPoint": {
-        "value": 3.5
+        "value": 3.6
       },
       "start": "2026-12-21T11:00:00+01:00",
       "end": "2026-12-21T12:00:00+01:00"
@@ -2505,135 +2071,134 @@
       },
       "symbolCode": {
         "next1Hour": "cloudy",
-        "next6Hours": "partlycloudy_day",
-        "next12Hours": "lightrain"
+        "next6Hours": "cloudy",
+        "next12Hours": "cloudy"
       },
       "precipitation": {
         "value": 0
       },
       "temperature": {
-        "value": 5.2
+        "value": 5.4
       },
       "wind": {
-        "direction": 215,
-        "speed": 3.3
+        "direction": 217,
+        "speed": 2.7
       },
       "feelsLike": {
         "value": 3
       },
       "pressure": {
-        "value": 1012
+        "value": 1011
       },
       "uvIndex": {
         "value": 0.8
       },
       "cloudCover": {
-        "value": 88,
+        "value": 100,
         "high": 0,
-        "middle": 21,
-        "low": 85,
+        "middle": 40,
+        "low": 100,
         "fog": 0
       },
       "humidity": {
-        "value": 90.8
+        "value": 91.1
       },
       "dewPoint": {
-        "value": 3.7
+        "value": 4
       },
       "start": "2026-12-21T12:00:00+01:00",
       "end": "2026-12-21T13:00:00+01:00"
     },
     {
       "symbol": {
-        "n": 3,
-        "clouds": 2,
+        "n": 4,
+        "clouds": 3,
         "precip": 0,
-        "var": "Sun",
         "sunup": false
       },
       "symbolCode": {
-        "next1Hour": "partlycloudy_day",
+        "next1Hour": "cloudy",
         "next6Hours": "cloudy",
-        "next12Hours": "lightrain"
+        "next12Hours": "cloudy"
       },
       "precipitation": {
         "value": 0
       },
       "temperature": {
-        "value": 5.8
+        "value": 5.6
       },
       "wind": {
-        "direction": 207,
-        "speed": 3.2
+        "direction": 216,
+        "speed": 2.9
       },
       "feelsLike": {
         "value": 3
       },
       "pressure": {
-        "value": 1011
+        "value": 1010
       },
       "uvIndex": {
         "value": 0.8
       },
       "cloudCover": {
-        "value": 61,
+        "value": 99,
         "high": 0,
-        "middle": 20,
-        "low": 58,
+        "middle": 38,
+        "low": 99,
         "fog": 0
       },
       "humidity": {
-        "value": 87.6
+        "value": 89.2
       },
       "dewPoint": {
-        "value": 3.8
+        "value": 3.9
       },
       "start": "2026-12-21T13:00:00+01:00",
       "end": "2026-12-21T14:00:00+01:00"
     },
     {
       "symbol": {
-        "n": 3,
-        "clouds": 2,
+        "n": 4,
+        "clouds": 3,
         "precip": 0,
-        "var": "Sun",
         "sunup": false
       },
       "symbolCode": {
-        "next1Hour": "partlycloudy_day",
-        "next6Hours": "lightrain"
+        "next1Hour": "cloudy",
+        "next6Hours": "cloudy",
+        "next12Hours": "cloudy"
       },
       "precipitation": {
         "value": 0
       },
       "temperature": {
-        "value": 6
+        "value": 5.7
       },
       "wind": {
-        "direction": 203,
-        "speed": 3.2
+        "direction": 210,
+        "speed": 2.9
       },
       "feelsLike": {
-        "value": 4
+        "value": 3
       },
       "pressure": {
-        "value": 1011
+        "value": 1010
       },
       "uvIndex": {
         "value": 0.6
       },
       "cloudCover": {
-        "value": 81,
+        "value": 96,
         "high": 0,
-        "middle": 71,
-        "low": 62,
+        "middle": 35,
+        "low": 95,
         "fog": 0
       },
       "humidity": {
-        "value": 85.4
+        "value": 88.6
       },
       "dewPoint": {
-        "value": 3.6
+        "value": 3.9
       },
       "start": "2026-12-21T14:00:00+01:00",
       "end": "2026-12-21T15:00:00+01:00"
@@ -2648,7 +2213,8 @@
       },
       "symbolCode": {
         "next1Hour": "partlycloudy_day",
-        "next6Hours": "lightrain"
+        "next6Hours": "cloudy",
+        "next12Hours": "cloudy"
       },
       "precipitation": {
         "value": 0
@@ -2657,45 +2223,45 @@
         "value": 5.9
       },
       "wind": {
-        "direction": 209,
-        "speed": 3
+        "direction": 210,
+        "speed": 2.9
       },
       "feelsLike": {
         "value": 4
       },
       "pressure": {
-        "value": 1011
+        "value": 1010
       },
       "uvIndex": {
         "value": 0.3
       },
       "cloudCover": {
-        "value": 84,
+        "value": 81,
         "high": 0,
-        "middle": 78,
-        "low": 65,
+        "middle": 18,
+        "low": 78,
         "fog": 0
       },
       "humidity": {
-        "value": 84.8
+        "value": 88
       },
       "dewPoint": {
-        "value": 3.4
+        "value": 4
       },
       "start": "2026-12-21T15:00:00+01:00",
       "end": "2026-12-21T16:00:00+01:00"
     },
     {
       "symbol": {
-        "n": 3,
-        "clouds": 2,
+        "n": 4,
+        "clouds": 3,
         "precip": 0,
-        "var": "Sun",
         "sunup": false
       },
       "symbolCode": {
-        "next1Hour": "partlycloudy_day",
-        "next6Hours": "lightrain"
+        "next1Hour": "cloudy",
+        "next6Hours": "cloudy",
+        "next12Hours": "cloudy"
       },
       "precipitation": {
         "value": 0
@@ -2704,30 +2270,30 @@
         "value": 5.6
       },
       "wind": {
-        "direction": 210,
+        "direction": 218,
         "speed": 2.5
       },
       "feelsLike": {
         "value": 4
       },
       "pressure": {
-        "value": 1011
+        "value": 1010
       },
       "uvIndex": {
         "value": 0.1
       },
       "cloudCover": {
-        "value": 84,
+        "value": 88,
         "high": 0,
-        "middle": 81,
-        "low": 70,
+        "middle": 55,
+        "low": 86,
         "fog": 0
       },
       "humidity": {
-        "value": 87.2
+        "value": 90.5
       },
       "dewPoint": {
-        "value": 3.5
+        "value": 4.1
       },
       "start": "2026-12-21T16:00:00+01:00",
       "end": "2026-12-21T17:00:00+01:00"
@@ -2741,7 +2307,8 @@
       },
       "symbolCode": {
         "next1Hour": "cloudy",
-        "next6Hours": "lightrain"
+        "next6Hours": "cloudy",
+        "next12Hours": "lightrain"
       },
       "precipitation": {
         "value": 0
@@ -2750,7 +2317,7 @@
         "value": 4.7
       },
       "wind": {
-        "direction": 221,
+        "direction": 222,
         "speed": 1.9
       },
       "feelsLike": {
@@ -2763,20 +2330,67 @@
         "value": 0
       },
       "cloudCover": {
-        "value": 100,
+        "value": 95,
         "high": 0,
-        "middle": 99,
-        "low": 94,
+        "middle": 87,
+        "low": 89,
         "fog": 0
       },
       "humidity": {
-        "value": 91
+        "value": 93.6
       },
       "dewPoint": {
-        "value": 3.2
+        "value": 3.7
       },
       "start": "2026-12-21T17:00:00+01:00",
       "end": "2026-12-21T18:00:00+01:00"
+    },
+    {
+      "symbol": {
+        "n": 4,
+        "clouds": 3,
+        "precip": 0,
+        "sunup": false
+      },
+      "symbolCode": {
+        "next1Hour": "cloudy",
+        "next6Hours": "cloudy",
+        "next12Hours": "lightrain"
+      },
+      "precipitation": {
+        "value": 0
+      },
+      "temperature": {
+        "value": 4.5
+      },
+      "wind": {
+        "direction": 224,
+        "speed": 1.8
+      },
+      "feelsLike": {
+        "value": 3
+      },
+      "pressure": {
+        "value": 1011
+      },
+      "uvIndex": {
+        "value": 0
+      },
+      "cloudCover": {
+        "value": 95,
+        "high": 0,
+        "middle": 86,
+        "low": 92,
+        "fog": 0
+      },
+      "humidity": {
+        "value": 94.3
+      },
+      "dewPoint": {
+        "value": 3.6
+      },
+      "start": "2026-12-21T18:00:00+01:00",
+      "end": "2026-12-21T19:00:00+01:00"
     },
     {
       "symbol": {
@@ -2788,87 +2402,40 @@
       },
       "symbolCode": {
         "next1Hour": "lightrain",
-        "next6Hours": "lightrain"
+        "next6Hours": "cloudy",
+        "next12Hours": "lightrain"
       },
       "precipitation": {
         "value": 0.2
       },
       "temperature": {
-        "value": 4.4
-      },
-      "wind": {
-        "direction": 223,
-        "speed": 1.7
-      },
-      "feelsLike": {
-        "value": 3
-      },
-      "pressure": {
-        "value": 1011
-      },
-      "uvIndex": {
-        "value": 0
-      },
-      "cloudCover": {
-        "value": 100,
-        "high": 0,
-        "middle": 98,
-        "low": 100,
-        "fog": 0
-      },
-      "humidity": {
-        "value": 92.2
-      },
-      "dewPoint": {
-        "value": 3.1
-      },
-      "start": "2026-12-21T18:00:00+01:00",
-      "end": "2026-12-21T19:00:00+01:00"
-    },
-    {
-      "symbol": {
-        "n": 9,
-        "clouds": 3,
-        "precipPhase": "Rain",
-        "precip": 2,
-        "sunup": false
-      },
-      "symbolCode": {
-        "next1Hour": "rain",
-        "next6Hours": "lightrain",
-        "next12Hours": "lightrain"
-      },
-      "precipitation": {
-        "value": 0.4
-      },
-      "temperature": {
         "value": 4.2
       },
       "wind": {
-        "direction": 225,
+        "direction": 224,
         "speed": 1.9
       },
       "feelsLike": {
         "value": 3
       },
       "pressure": {
-        "value": 1011
+        "value": 1010
       },
       "uvIndex": {
         "value": 0
       },
       "cloudCover": {
         "value": 100,
-        "high": 0,
+        "high": 9,
         "middle": 100,
-        "low": 100,
-        "fog": 0
+        "low": 99,
+        "fog": 2
       },
       "humidity": {
-        "value": 93.3
+        "value": 94.5
       },
       "dewPoint": {
-        "value": 3.1
+        "value": 3.3
       },
       "start": "2026-12-21T19:00:00+01:00",
       "end": "2026-12-21T20:00:00+01:00"
@@ -2882,36 +2449,38 @@
         "sunup": false
       },
       "symbolCode": {
-        "next1Hour": "lightrain"
+        "next1Hour": "lightrain",
+        "next6Hours": "cloudy",
+        "next12Hours": "lightsleet"
       },
       "precipitation": {
-        "value": 0.4
+        "value": 0.2
       },
       "temperature": {
         "value": 4.1
       },
       "wind": {
-        "direction": 220,
-        "speed": 2.4
+        "direction": 218,
+        "speed": 2.2
       },
       "feelsLike": {
         "value": 2
       },
       "pressure": {
-        "value": 1011
+        "value": 1010
       },
       "uvIndex": {
         "value": 0
       },
       "cloudCover": {
         "value": 100,
-        "high": 3,
-        "middle": 100,
+        "high": 8,
+        "middle": 98,
         "low": 100,
         "fog": 3
       },
       "humidity": {
-        "value": 94.4
+        "value": 94.8
       },
       "dewPoint": {
         "value": 3.2
@@ -2927,17 +2496,19 @@
         "sunup": false
       },
       "symbolCode": {
-        "next1Hour": "cloudy"
+        "next1Hour": "cloudy",
+        "next6Hours": "cloudy",
+        "next12Hours": "lightsleet"
       },
       "precipitation": {
         "value": 0
       },
       "temperature": {
-        "value": 4
+        "value": 4.3
       },
       "wind": {
         "direction": 217,
-        "speed": 2.7
+        "speed": 2.4
       },
       "feelsLike": {
         "value": 2
@@ -2949,17 +2520,17 @@
         "value": 0
       },
       "cloudCover": {
-        "value": 100,
-        "high": 36,
-        "middle": 93,
-        "low": 98,
-        "fog": 8
+        "value": 95,
+        "high": 56,
+        "middle": 62,
+        "low": 90,
+        "fog": 3
       },
       "humidity": {
-        "value": 95.4
+        "value": 94.6
       },
       "dewPoint": {
-        "value": 3.2
+        "value": 3.4
       },
       "start": "2026-12-21T21:00:00+01:00",
       "end": "2026-12-21T22:00:00+01:00"
@@ -2972,39 +2543,41 @@
         "sunup": false
       },
       "symbolCode": {
-        "next1Hour": "cloudy"
+        "next1Hour": "cloudy",
+        "next6Hours": "cloudy",
+        "next12Hours": "lightsleet"
       },
       "precipitation": {
         "value": 0
       },
       "temperature": {
-        "value": 3.9
+        "value": 4.1
       },
       "wind": {
-        "direction": 219,
-        "speed": 2.5
+        "direction": 220,
+        "speed": 2.1
       },
       "feelsLike": {
         "value": 2
       },
       "pressure": {
-        "value": 1010
+        "value": 1009
       },
       "uvIndex": {
         "value": 0
       },
       "cloudCover": {
-        "value": 96,
-        "high": 63,
-        "middle": 56,
-        "low": 86,
-        "fog": 11
+        "value": 98,
+        "high": 59,
+        "middle": 41,
+        "low": 96,
+        "fog": 0
       },
       "humidity": {
-        "value": 95.8
+        "value": 95
       },
       "dewPoint": {
-        "value": 3.2
+        "value": 3.3
       },
       "start": "2026-12-21T22:00:00+01:00",
       "end": "2026-12-21T23:00:00+01:00"
@@ -3017,36 +2590,38 @@
         "sunup": false
       },
       "symbolCode": {
-        "next1Hour": "cloudy"
+        "next1Hour": "cloudy",
+        "next6Hours": "lightrain",
+        "next12Hours": "sleet"
       },
       "precipitation": {
         "value": 0
       },
       "temperature": {
-        "value": 3.6
+        "value": 3.7
       },
       "wind": {
-        "direction": 222,
-        "speed": 2.2
+        "direction": 211,
+        "speed": 1.9
       },
       "feelsLike": {
         "value": 2
       },
       "pressure": {
-        "value": 1009
+        "value": 1008
       },
       "uvIndex": {
         "value": 0
       },
       "cloudCover": {
-        "value": 96,
-        "high": 88,
-        "middle": 42,
-        "low": 66,
-        "fog": 13
+        "value": 93,
+        "high": 84,
+        "middle": 54,
+        "low": 64,
+        "fog": 0
       },
       "humidity": {
-        "value": 95.9
+        "value": 95.4
       },
       "dewPoint": {
         "value": 2.9
@@ -3062,42 +2637,603 @@
         "sunup": false
       },
       "symbolCode": {
-        "next1Hour": "cloudy"
+        "next1Hour": "cloudy",
+        "next6Hours": "lightrain",
+        "next12Hours": "sleet"
       },
       "precipitation": {
         "value": 0
       },
       "temperature": {
-        "value": 3.3
+        "value": 3.2
       },
       "wind": {
-        "direction": 210,
-        "speed": 1.8
+        "direction": 211,
+        "speed": 1.5
       },
       "feelsLike": {
         "value": 2
       },
       "pressure": {
-        "value": 1008
+        "value": 1007
       },
       "uvIndex": {
         "value": 0
       },
       "cloudCover": {
-        "value": 98,
-        "high": 74,
-        "middle": 79,
-        "low": 63,
-        "fog": 16
+        "value": 99,
+        "high": 92,
+        "middle": 95,
+        "low": 47,
+        "fog": 6
       },
       "humidity": {
-        "value": 96.1
+        "value": 95.7
       },
       "dewPoint": {
-        "value": 2.6
+        "value": 2.4
       },
       "start": "2026-12-22T00:00:00+01:00",
       "end": "2026-12-22T01:00:00+01:00"
+    },
+    {
+      "symbol": {
+        "n": 4,
+        "clouds": 3,
+        "precip": 0,
+        "sunup": false
+      },
+      "symbolCode": {
+        "next1Hour": "cloudy",
+        "next6Hours": "lightrain",
+        "next12Hours": "rain"
+      },
+      "precipitation": {
+        "value": 0
+      },
+      "temperature": {
+        "value": 2.9
+      },
+      "wind": {
+        "direction": 204,
+        "speed": 1.5
+      },
+      "feelsLike": {
+        "value": 2
+      },
+      "pressure": {
+        "value": 1006
+      },
+      "uvIndex": {
+        "value": 0
+      },
+      "cloudCover": {
+        "value": 99,
+        "high": 91,
+        "middle": 95,
+        "low": 60,
+        "fog": 15
+      },
+      "humidity": {
+        "value": 95.1
+      },
+      "dewPoint": {
+        "value": 2.1
+      },
+      "start": "2026-12-22T01:00:00+01:00",
+      "end": "2026-12-22T02:00:00+01:00"
+    },
+    {
+      "symbol": {
+        "n": 4,
+        "clouds": 3,
+        "precip": 0,
+        "sunup": false
+      },
+      "symbolCode": {
+        "next1Hour": "cloudy",
+        "next6Hours": "rain"
+      },
+      "precipitation": {
+        "value": 0
+      },
+      "temperature": {
+        "value": 2.8
+      },
+      "wind": {
+        "direction": 203,
+        "speed": 1.4
+      },
+      "feelsLike": {
+        "value": 2
+      },
+      "pressure": {
+        "value": 1005
+      },
+      "uvIndex": {
+        "value": 0
+      },
+      "cloudCover": {
+        "value": 100,
+        "high": 95,
+        "middle": 100,
+        "low": 60,
+        "fog": 20
+      },
+      "humidity": {
+        "value": 95.2
+      },
+      "dewPoint": {
+        "value": 2
+      },
+      "start": "2026-12-22T02:00:00+01:00",
+      "end": "2026-12-22T03:00:00+01:00"
+    },
+    {
+      "symbol": {
+        "n": 46,
+        "clouds": 3,
+        "precipPhase": "Rain",
+        "precip": 1,
+        "sunup": false
+      },
+      "symbolCode": {
+        "next1Hour": "lightrain",
+        "next6Hours": "rain"
+      },
+      "precipitation": {
+        "value": 0.2
+      },
+      "temperature": {
+        "value": 2.9
+      },
+      "wind": {
+        "direction": 221,
+        "speed": 1.2
+      },
+      "feelsLike": {
+        "value": 2.9
+      },
+      "pressure": {
+        "value": 1004
+      },
+      "uvIndex": {
+        "value": 0
+      },
+      "cloudCover": {
+        "value": 100,
+        "high": 98,
+        "middle": 100,
+        "low": 62,
+        "fog": 26
+      },
+      "humidity": {
+        "value": 94.9
+      },
+      "dewPoint": {
+        "value": 2
+      },
+      "start": "2026-12-22T03:00:00+01:00",
+      "end": "2026-12-22T04:00:00+01:00"
+    },
+    {
+      "symbol": {
+        "n": 9,
+        "clouds": 3,
+        "precipPhase": "Rain",
+        "precip": 2,
+        "sunup": false
+      },
+      "symbolCode": {
+        "next1Hour": "rain",
+        "next6Hours": "rain"
+      },
+      "precipitation": {
+        "value": 0.5
+      },
+      "temperature": {
+        "value": 2.9
+      },
+      "wind": {
+        "direction": 221,
+        "speed": 1.5
+      },
+      "feelsLike": {
+        "value": 2
+      },
+      "pressure": {
+        "value": 1004
+      },
+      "uvIndex": {
+        "value": 0
+      },
+      "cloudCover": {
+        "value": 100,
+        "high": 98,
+        "middle": 100,
+        "low": 57,
+        "fog": 31
+      },
+      "humidity": {
+        "value": 95.8
+      },
+      "dewPoint": {
+        "value": 2.2
+      },
+      "start": "2026-12-22T04:00:00+01:00",
+      "end": "2026-12-22T05:00:00+01:00"
+    },
+    {
+      "symbol": {
+        "n": 9,
+        "clouds": 3,
+        "precipPhase": "Rain",
+        "precip": 2,
+        "sunup": false
+      },
+      "symbolCode": {
+        "next1Hour": "rain",
+        "next6Hours": "heavyrain"
+      },
+      "precipitation": {
+        "value": 0.6
+      },
+      "temperature": {
+        "value": 2.8
+      },
+      "wind": {
+        "direction": 190,
+        "speed": 1.4
+      },
+      "feelsLike": {
+        "value": 2
+      },
+      "pressure": {
+        "value": 1003
+      },
+      "uvIndex": {
+        "value": 0
+      },
+      "cloudCover": {
+        "value": 100,
+        "high": 99,
+        "middle": 100,
+        "low": 78,
+        "fog": 26
+      },
+      "humidity": {
+        "value": 96.5
+      },
+      "dewPoint": {
+        "value": 2.2
+      },
+      "start": "2026-12-22T05:00:00+01:00",
+      "end": "2026-12-22T06:00:00+01:00"
+    },
+    {
+      "symbol": {
+        "n": 9,
+        "clouds": 3,
+        "precipPhase": "Rain",
+        "precip": 2,
+        "sunup": false
+      },
+      "symbolCode": {
+        "next1Hour": "rain",
+        "next6Hours": "heavysleet"
+      },
+      "precipitation": {
+        "value": 0.6
+      },
+      "temperature": {
+        "value": 2.6
+      },
+      "wind": {
+        "direction": 210,
+        "speed": 1.4
+      },
+      "feelsLike": {
+        "value": 1
+      },
+      "pressure": {
+        "value": 1004
+      },
+      "uvIndex": {
+        "value": 0
+      },
+      "cloudCover": {
+        "value": 100,
+        "high": 100,
+        "middle": 100,
+        "low": 100,
+        "fog": 48
+      },
+      "humidity": {
+        "value": 97.1
+      },
+      "dewPoint": {
+        "value": 2
+      },
+      "start": "2026-12-22T06:00:00+01:00",
+      "end": "2026-12-22T07:00:00+01:00"
+    },
+    {
+      "symbol": {
+        "n": 48,
+        "clouds": 3,
+        "precipPhase": "Sleet",
+        "precip": 3,
+        "sunup": false
+      },
+      "symbolCode": {
+        "next1Hour": "heavysleet",
+        "next6Hours": "heavysleet",
+        "next12Hours": "lightrain"
+      },
+      "precipitation": {
+        "value": 1.2
+      },
+      "temperature": {
+        "value": 2.2
+      },
+      "wind": {
+        "direction": 204,
+        "speed": 1.6
+      },
+      "feelsLike": {
+        "value": 1
+      },
+      "pressure": {
+        "value": 1004
+      },
+      "uvIndex": {
+        "value": 0
+      },
+      "cloudCover": {
+        "value": 100,
+        "high": 49,
+        "middle": 100,
+        "low": 100,
+        "fog": 48
+      },
+      "humidity": {
+        "value": 98.6
+      },
+      "dewPoint": {
+        "value": 1.9
+      },
+      "start": "2026-12-22T07:00:00+01:00",
+      "end": "2026-12-22T08:00:00+01:00"
+    },
+    {
+      "symbol": {
+        "n": 48,
+        "clouds": 3,
+        "precipPhase": "Sleet",
+        "precip": 3,
+        "sunup": false
+      },
+      "symbolCode": {
+        "next1Hour": "heavysleet"
+      },
+      "precipitation": {
+        "value": 1.9
+      },
+      "temperature": {
+        "value": 1.9
+      },
+      "wind": {
+        "direction": 201,
+        "speed": 1.8
+      },
+      "feelsLike": {
+        "value": 0
+      },
+      "pressure": {
+        "value": 1005
+      },
+      "uvIndex": {
+        "value": 0
+      },
+      "cloudCover": {
+        "value": 100,
+        "high": 41,
+        "middle": 100,
+        "low": 100,
+        "fog": 48
+      },
+      "humidity": {
+        "value": 99.4
+      },
+      "dewPoint": {
+        "value": 1.7
+      },
+      "start": "2026-12-22T08:00:00+01:00",
+      "end": "2026-12-22T09:00:00+01:00"
+    },
+    {
+      "symbol": {
+        "n": 48,
+        "clouds": 3,
+        "precipPhase": "Sleet",
+        "precip": 3,
+        "sunup": false
+      },
+      "symbolCode": {
+        "next1Hour": "heavysleet"
+      },
+      "precipitation": {
+        "value": 1.6
+      },
+      "temperature": {
+        "value": 1.7
+      },
+      "wind": {
+        "direction": 204,
+        "speed": 2.1
+      },
+      "feelsLike": {
+        "value": -1
+      },
+      "pressure": {
+        "value": 1005
+      },
+      "uvIndex": {
+        "value": 0.1
+      },
+      "cloudCover": {
+        "value": 100,
+        "high": 92,
+        "middle": 100,
+        "low": 100,
+        "fog": 48
+      },
+      "humidity": {
+        "value": 99.2
+      },
+      "dewPoint": {
+        "value": 1.4
+      },
+      "start": "2026-12-22T09:00:00+01:00",
+      "end": "2026-12-22T10:00:00+01:00"
+    },
+    {
+      "symbol": {
+        "n": 48,
+        "clouds": 3,
+        "precipPhase": "Sleet",
+        "precip": 3,
+        "sunup": false
+      },
+      "symbolCode": {
+        "next1Hour": "heavysleet"
+      },
+      "precipitation": {
+        "value": 1
+      },
+      "temperature": {
+        "value": 1.7
+      },
+      "wind": {
+        "direction": 214,
+        "speed": 2.1
+      },
+      "feelsLike": {
+        "value": -1
+      },
+      "pressure": {
+        "value": 1006
+      },
+      "uvIndex": {
+        "value": 0.4
+      },
+      "cloudCover": {
+        "value": 100,
+        "high": 86,
+        "middle": 100,
+        "low": 100,
+        "fog": 13
+      },
+      "humidity": {
+        "value": 98.9
+      },
+      "dewPoint": {
+        "value": 1.4
+      },
+      "start": "2026-12-22T10:00:00+01:00",
+      "end": "2026-12-22T11:00:00+01:00"
+    },
+    {
+      "symbol": {
+        "n": 12,
+        "clouds": 3,
+        "precipPhase": "Sleet",
+        "precip": 2,
+        "sunup": false
+      },
+      "symbolCode": {
+        "next1Hour": "sleet"
+      },
+      "precipitation": {
+        "value": 0.7
+      },
+      "temperature": {
+        "value": 1.8
+      },
+      "wind": {
+        "direction": 224,
+        "speed": 1.9
+      },
+      "feelsLike": {
+        "value": 0
+      },
+      "pressure": {
+        "value": 1007
+      },
+      "uvIndex": {
+        "value": 0.7
+      },
+      "cloudCover": {
+        "value": 100,
+        "high": 59,
+        "middle": 100,
+        "low": 100,
+        "fog": 15
+      },
+      "humidity": {
+        "value": 98.3
+      },
+      "dewPoint": {
+        "value": 1.4
+      },
+      "start": "2026-12-22T11:00:00+01:00",
+      "end": "2026-12-22T12:00:00+01:00"
+    },
+    {
+      "symbol": {
+        "n": 9,
+        "clouds": 3,
+        "precipPhase": "Rain",
+        "precip": 2,
+        "sunup": false
+      },
+      "symbolCode": {
+        "next1Hour": "rain"
+      },
+      "precipitation": {
+        "value": 0.6
+      },
+      "temperature": {
+        "value": 1.9
+      },
+      "wind": {
+        "direction": 221,
+        "speed": 1.8
+      },
+      "feelsLike": {
+        "value": 0
+      },
+      "pressure": {
+        "value": 1007
+      },
+      "uvIndex": {
+        "value": 1
+      },
+      "cloudCover": {
+        "value": 100,
+        "high": 80,
+        "middle": 100,
+        "low": 99,
+        "fog": 2
+      },
+      "humidity": {
+        "value": 98.2
+      },
+      "dewPoint": {
+        "value": 1.5
+      },
+      "start": "2026-12-22T12:00:00+01:00",
+      "end": "2026-12-22T13:00:00+01:00"
     }
   ],
   "longIntervals": [
@@ -3110,139 +3246,90 @@
         "sunup": false
       },
       "symbolCode": {
-        "next1Hour": "rainshowers_day",
+        "next1Hour": "heavyrain",
         "next6Hours": "heavyrain",
-        "next12Hours": "rain"
+        "next12Hours": "lightrain"
       },
       "precipitation": {
-        "value": 10.6
+        "value": 7.4
       },
       "temperature": {
-        "value": 8.5,
-        "min": 5.2,
-        "max": 8.4
+        "value": 5.3,
+        "min": 3.8,
+        "max": 5.1
       },
       "wind": {
-        "direction": 250,
-        "speed": 3.7
+        "direction": 76,
+        "speed": 0.9
       },
       "feelsLike": {
-        "value": 6
+        "value": 5.3
       },
       "pressure": {
-        "value": 997
+        "value": 998
       },
       "cloudCover": {
-        "value": 55,
-        "high": 28,
-        "middle": 46,
-        "low": 6,
+        "value": 100,
+        "high": 98,
+        "middle": 100,
+        "low": 96,
         "fog": 0
       },
       "humidity": {
-        "value": 87.4
-      },
-      "dewPoint": {
-        "value": 6.5
-      },
-      "start": "2026-12-19T14:00:00+01:00",
-      "end": "2026-12-19T18:00:00+01:00",
-      "nominalStart": "2026-12-19T12:00:00+01:00",
-      "nominalEnd": "2026-12-19T18:00:00+01:00"
-    },
-    {
-      "symbol": {
-        "n": 9,
-        "clouds": 3,
-        "precipPhase": "Rain",
-        "precip": 2,
-        "sunup": false
-      },
-      "symbolCode": {
-        "next1Hour": "rain",
-        "next6Hours": "rain",
-        "next12Hours": "lightrainshowers_night"
-      },
-      "precipitation": {
-        "value": 6
-      },
-      "temperature": {
-        "value": 6,
-        "min": 5.2,
-        "max": 5.7
-      },
-      "wind": {
-        "direction": 157,
-        "speed": 1.2
-      },
-      "feelsLike": {
-        "value": 6
-      },
-      "pressure": {
-        "value": 997
-      },
-      "cloudCover": {
-        "value": 96,
-        "high": 61,
-        "middle": 93,
-        "low": 22,
-        "fog": 0
-      },
-      "humidity": {
-        "value": 92.1
+        "value": 96.4
       },
       "dewPoint": {
         "value": 4.7
       },
-      "start": "2026-12-19T18:00:00+01:00",
+      "start": "2026-12-19T23:00:00+01:00",
       "end": "2026-12-20T00:00:00+01:00",
       "nominalStart": "2026-12-19T18:00:00+01:00",
       "nominalEnd": "2026-12-20T00:00:00+01:00"
     },
     {
       "symbol": {
-        "n": 40,
+        "n": 5,
         "clouds": 2,
         "precipPhase": "Rain",
-        "precip": 1,
+        "precip": 2,
         "var": "Moon",
         "sunup": false
       },
       "symbolCode": {
-        "next1Hour": "lightrain",
-        "next6Hours": "lightrainshowers_night",
+        "next1Hour": "heavyrain",
+        "next6Hours": "rainshowers_night",
         "next12Hours": "lightrainshowers_day"
       },
       "precipitation": {
-        "value": 0.7
+        "value": 3.6
       },
       "temperature": {
-        "value": 5.7,
-        "min": 2.8,
-        "max": 5.1
+        "value": 5.1,
+        "min": 3.2,
+        "max": 4.9
       },
       "wind": {
-        "direction": 331,
-        "speed": 0.8
+        "direction": 95,
+        "speed": 0.6
       },
       "feelsLike": {
-        "value": 5.7
+        "value": 5.1
       },
       "pressure": {
-        "value": 997
+        "value": 998
       },
       "cloudCover": {
         "value": 100,
         "high": 99,
-        "middle": 98,
-        "low": 1,
+        "middle": 100,
+        "low": 100,
         "fog": 0
       },
       "humidity": {
-        "value": 89.5
+        "value": 96.5
       },
       "dewPoint": {
-        "value": 4
+        "value": 4.5
       },
       "start": "2026-12-20T00:00:00+01:00",
       "end": "2026-12-20T06:00:00+01:00",
@@ -3251,48 +3338,46 @@
     },
     {
       "symbol": {
-        "n": 40,
-        "clouds": 2,
-        "precipPhase": "Rain",
-        "precip": 1,
-        "var": "Sun",
+        "n": 15,
+        "clouds": 3,
+        "precip": 0,
         "sunup": false
       },
       "symbolCode": {
-        "next1Hour": "clearsky_night",
-        "next6Hours": "lightrainshowers_day",
+        "next1Hour": "partlycloudy_night",
+        "next6Hours": "fog",
         "next12Hours": "lightrainshowers_day"
       },
       "precipitation": {
-        "value": 1.7
+        "value": 0
       },
       "temperature": {
-        "value": 2.8,
-        "min": 2.5,
-        "max": 5.6
+        "value": 3.2,
+        "min": 1.4,
+        "max": 6.4
       },
       "wind": {
-        "direction": 254,
-        "speed": 1
+        "direction": 262,
+        "speed": 0.9
       },
       "feelsLike": {
-        "value": 2.8
+        "value": 3.2
       },
       "pressure": {
-        "value": 995
+        "value": 996
       },
       "cloudCover": {
-        "value": 7,
-        "high": 2,
-        "middle": 0,
-        "low": 5,
-        "fog": 0
+        "value": 52,
+        "high": 25,
+        "middle": 22,
+        "low": 19,
+        "fog": 12
       },
       "humidity": {
-        "value": 93.4
+        "value": 96.9
       },
       "dewPoint": {
-        "value": 1.7
+        "value": 2.6
       },
       "start": "2026-12-20T06:00:00+01:00",
       "end": "2026-12-20T12:00:00+01:00",
@@ -3301,53 +3386,102 @@
     },
     {
       "symbol": {
-        "n": 5,
+        "n": 40,
         "clouds": 2,
         "precipPhase": "Rain",
-        "precip": 2,
+        "precip": 1,
         "var": "Sun",
         "sunup": false
       },
       "symbolCode": {
-        "next1Hour": "heavyrain",
-        "next6Hours": "rainshowers_day",
-        "next12Hours": "rain"
+        "next1Hour": "lightrainshowers_day",
+        "next6Hours": "lightrainshowers_day",
+        "next12Hours": "lightrain"
       },
       "precipitation": {
-        "value": 2.6
+        "value": 1
       },
       "temperature": {
-        "value": 5.6,
-        "min": 4.1,
-        "max": 5.9
+        "value": 6.4,
+        "min": 5.4,
+        "max": 7.7
       },
       "wind": {
-        "direction": 197,
-        "speed": 2.6
+        "direction": 239,
+        "speed": 2.4
       },
       "feelsLike": {
-        "value": 4
+        "value": 5
       },
       "pressure": {
         "value": 998
       },
       "cloudCover": {
-        "value": 100,
-        "high": 78,
-        "middle": 100,
-        "low": 50,
-        "fog": 0
+        "value": 34,
+        "high": 1,
+        "middle": 25,
+        "low": 13,
+        "fog": 1
       },
       "humidity": {
-        "value": 91.4
+        "value": 90.7
       },
       "dewPoint": {
-        "value": 4.2
+        "value": 4.9
       },
       "start": "2026-12-20T12:00:00+01:00",
       "end": "2026-12-20T18:00:00+01:00",
       "nominalStart": "2026-12-20T12:00:00+01:00",
       "nominalEnd": "2026-12-20T18:00:00+01:00"
+    },
+    {
+      "symbol": {
+        "n": 46,
+        "clouds": 3,
+        "precipPhase": "Rain",
+        "precip": 1,
+        "sunup": false
+      },
+      "symbolCode": {
+        "next1Hour": "partlycloudy_night",
+        "next6Hours": "lightrain",
+        "next12Hours": "lightrain"
+      },
+      "precipitation": {
+        "value": 1.9
+      },
+      "temperature": {
+        "value": 5.4,
+        "min": 4.3,
+        "max": 5.2
+      },
+      "wind": {
+        "direction": 206,
+        "speed": 3
+      },
+      "feelsLike": {
+        "value": 3
+      },
+      "pressure": {
+        "value": 1001
+      },
+      "cloudCover": {
+        "value": 66,
+        "high": 4,
+        "middle": 32,
+        "low": 58,
+        "fog": 1
+      },
+      "humidity": {
+        "value": 92.3
+      },
+      "dewPoint": {
+        "value": 4.2
+      },
+      "start": "2026-12-20T18:00:00+01:00",
+      "end": "2026-12-21T00:00:00+01:00",
+      "nominalStart": "2026-12-20T18:00:00+01:00",
+      "nominalEnd": "2026-12-21T00:00:00+01:00"
     },
     {
       "symbol": {
@@ -3360,87 +3494,38 @@
       "symbolCode": {
         "next1Hour": "lightrain",
         "next6Hours": "rain",
-        "next12Hours": "rain"
+        "next12Hours": "lightrain"
       },
       "precipitation": {
-        "value": 4
+        "value": 5.1
       },
       "temperature": {
-        "value": 4.1,
-        "min": 4.4,
-        "max": 5
-      },
-      "wind": {
-        "direction": 229,
-        "speed": 2.2
-      },
-      "feelsLike": {
-        "value": 2
-      },
-      "pressure": {
-        "value": 1001
-      },
-      "cloudCover": {
-        "value": 88,
-        "high": 15,
-        "middle": 84,
-        "low": 64,
-        "fog": 1
-      },
-      "humidity": {
-        "value": 92.4
-      },
-      "dewPoint": {
-        "value": 2.9
-      },
-      "start": "2026-12-20T18:00:00+01:00",
-      "end": "2026-12-21T00:00:00+01:00",
-      "nominalStart": "2026-12-20T18:00:00+01:00",
-      "nominalEnd": "2026-12-21T00:00:00+01:00"
-    },
-    {
-      "symbol": {
-        "n": 10,
-        "clouds": 3,
-        "precipPhase": "Rain",
-        "precip": 3,
-        "sunup": false
-      },
-      "symbolCode": {
-        "next1Hour": "lightrain",
-        "next6Hours": "heavyrain",
-        "next12Hours": "rain"
-      },
-      "precipitation": {
-        "value": 6.7
-      },
-      "temperature": {
-        "value": 4.6,
-        "min": 3.4,
+        "value": 4.3,
+        "min": 3.2,
         "max": 4.6
       },
       "wind": {
-        "direction": 208,
-        "speed": 3.7
+        "direction": 212,
+        "speed": 3.5
       },
       "feelsLike": {
-        "value": 2
+        "value": 1
       },
       "pressure": {
-        "value": 1006
+        "value": 1005
       },
       "cloudCover": {
-        "value": 97,
-        "high": 1,
-        "middle": 75,
-        "low": 97,
-        "fog": 11
+        "value": 98,
+        "high": 54,
+        "middle": 59,
+        "low": 88,
+        "fog": 9
       },
       "humidity": {
-        "value": 94.9
+        "value": 96.2
       },
       "dewPoint": {
-        "value": 3.7
+        "value": 3.6
       },
       "start": "2026-12-21T00:00:00+01:00",
       "end": "2026-12-21T06:00:00+01:00",
@@ -3456,40 +3541,40 @@
         "sunup": false
       },
       "symbolCode": {
-        "next1Hour": "heavyrain",
+        "next1Hour": "rain",
         "next6Hours": "lightrain",
         "next12Hours": "lightrain"
       },
       "precipitation": {
-        "value": 2.2
+        "value": 0.7
       },
       "temperature": {
-        "value": 3.4,
-        "min": 3.3,
-        "max": 5.2
+        "value": 3.2,
+        "min": 3,
+        "max": 5.4
       },
       "wind": {
         "direction": 220,
-        "speed": 2.9
+        "speed": 3.1
       },
       "feelsLike": {
-        "value": 1
+        "value": 0
       },
       "pressure": {
         "value": 1008
       },
       "cloudCover": {
-        "value": 100,
-        "high": 98,
-        "middle": 99,
-        "low": 100,
-        "fog": 45
+        "value": 98,
+        "high": 54,
+        "middle": 80,
+        "low": 90,
+        "fog": 2
       },
       "humidity": {
-        "value": 98.1
+        "value": 97.2
       },
       "dewPoint": {
-        "value": 3
+        "value": 2.7
       },
       "start": "2026-12-21T06:00:00+01:00",
       "end": "2026-12-21T12:00:00+01:00",
@@ -3498,76 +3583,27 @@
     },
     {
       "symbol": {
-        "n": 3,
-        "clouds": 2,
+        "n": 4,
+        "clouds": 3,
         "precip": 0,
-        "var": "Sun",
         "sunup": false
       },
       "symbolCode": {
         "next1Hour": "cloudy",
-        "next6Hours": "partlycloudy_day",
-        "next12Hours": "lightrain"
+        "next6Hours": "cloudy",
+        "next12Hours": "cloudy"
       },
       "precipitation": {
         "value": 0
       },
       "temperature": {
-        "value": 5.2,
-        "min": 4.4,
-        "max": 6
+        "value": 5.4,
+        "min": 4.5,
+        "max": 5.9
       },
       "wind": {
-        "direction": 215,
-        "speed": 3.3
-      },
-      "feelsLike": {
-        "value": 3
-      },
-      "pressure": {
-        "value": 1012
-      },
-      "cloudCover": {
-        "value": 88,
-        "high": 0,
-        "middle": 21,
-        "low": 85,
-        "fog": 0
-      },
-      "humidity": {
-        "value": 90.8
-      },
-      "dewPoint": {
-        "value": 3.7
-      },
-      "start": "2026-12-21T12:00:00+01:00",
-      "end": "2026-12-21T18:00:00+01:00",
-      "nominalStart": "2026-12-21T12:00:00+01:00",
-      "nominalEnd": "2026-12-21T18:00:00+01:00"
-    },
-    {
-      "symbol": {
-        "n": 46,
-        "clouds": 3,
-        "precipPhase": "Rain",
-        "precip": 1,
-        "sunup": false
-      },
-      "symbolCode": {
-        "next1Hour": "lightrain",
-        "next6Hours": "lightrain"
-      },
-      "precipitation": {
-        "value": 1
-      },
-      "temperature": {
-        "value": 4.4,
-        "min": 3.3,
-        "max": 4.2
-      },
-      "wind": {
-        "direction": 223,
-        "speed": 1.7
+        "direction": 217,
+        "speed": 2.7
       },
       "feelsLike": {
         "value": 3
@@ -3578,15 +3614,63 @@
       "cloudCover": {
         "value": 100,
         "high": 0,
-        "middle": 98,
+        "middle": 40,
         "low": 100,
         "fog": 0
       },
       "humidity": {
-        "value": 92.2
+        "value": 91.1
       },
       "dewPoint": {
-        "value": 3.1
+        "value": 4
+      },
+      "start": "2026-12-21T12:00:00+01:00",
+      "end": "2026-12-21T18:00:00+01:00",
+      "nominalStart": "2026-12-21T12:00:00+01:00",
+      "nominalEnd": "2026-12-21T18:00:00+01:00"
+    },
+    {
+      "symbol": {
+        "n": 4,
+        "clouds": 3,
+        "precip": 0,
+        "sunup": false
+      },
+      "symbolCode": {
+        "next1Hour": "cloudy",
+        "next6Hours": "cloudy",
+        "next12Hours": "lightrain"
+      },
+      "precipitation": {
+        "value": 0.4
+      },
+      "temperature": {
+        "value": 4.5,
+        "min": 3.2,
+        "max": 4.3
+      },
+      "wind": {
+        "direction": 224,
+        "speed": 1.8
+      },
+      "feelsLike": {
+        "value": 3
+      },
+      "pressure": {
+        "value": 1011
+      },
+      "cloudCover": {
+        "value": 95,
+        "high": 0,
+        "middle": 86,
+        "low": 92,
+        "fog": 0
+      },
+      "humidity": {
+        "value": 94.3
+      },
+      "dewPoint": {
+        "value": 3.6
       },
       "start": "2026-12-21T18:00:00+01:00",
       "end": "2026-12-22T00:00:00+01:00",
@@ -3595,100 +3679,98 @@
     },
     {
       "symbol": {
-        "n": 9,
+        "n": 46,
         "clouds": 3,
         "precipPhase": "Rain",
-        "precip": 2,
+        "precip": 1,
         "sunup": false
       },
       "symbolCode": {
-        "next6Hours": "rain",
-        "next12Hours": "rain"
+        "next1Hour": "cloudy",
+        "next6Hours": "lightrain",
+        "next12Hours": "sleet"
       },
       "precipitation": {
-        "value": 3.5
+        "value": 1.3
       },
       "temperature": {
-        "value": 3,
-        "min": 2,
-        "max": 3.3
+        "value": 3.2,
+        "min": 2.6,
+        "max": 2.9
       },
       "wind": {
-        "direction": 198,
-        "speed": 1.7
+        "direction": 211,
+        "speed": 1.5
       },
       "feelsLike": {
-        "value": 1
+        "value": 2
       },
       "pressure": {
         "value": 1007
       },
-      "uvIndex": {
-        "value": 0
-      },
       "cloudCover": {
         "value": 99,
-        "high": 79,
-        "middle": 88,
-        "low": 62,
-        "fog": 20
+        "high": 92,
+        "middle": 95,
+        "low": 47,
+        "fog": 6
       },
       "humidity": {
-        "value": 95.5
+        "value": 95.7
       },
       "dewPoint": {
-        "value": 2.2
+        "value": 2.4
       },
-      "start": "2026-12-22T01:00:00+01:00",
-      "end": "2026-12-22T07:00:00+01:00",
+      "start": "2026-12-22T00:00:00+01:00",
+      "end": "2026-12-22T06:00:00+01:00",
       "nominalStart": "2026-12-22T00:00:00+01:00",
       "nominalEnd": "2026-12-22T06:00:00+01:00"
     },
     {
       "symbol": {
-        "n": 9,
+        "n": 48,
         "clouds": 3,
-        "precipPhase": "Rain",
-        "precip": 2,
+        "precipPhase": "Sleet",
+        "precip": 3,
         "sunup": false
       },
       "symbolCode": {
-        "next6Hours": "rain",
-        "next12Hours": "lightrain"
+        "next1Hour": "rain",
+        "next6Hours": "heavysleet"
       },
       "precipitation": {
-        "value": 5.8
+        "value": 7
       },
       "temperature": {
-        "value": 2,
+        "value": 2.6,
         "min": 1.7,
-        "max": 3
+        "max": 2.2
       },
       "wind": {
-        "direction": 212,
-        "speed": 1.7
+        "direction": 210,
+        "speed": 1.4
       },
       "feelsLike": {
-        "value": 0
+        "value": 1
       },
       "pressure": {
-        "value": 1003
+        "value": 1004
       },
       "cloudCover": {
         "value": 100,
-        "high": 96,
+        "high": 100,
         "middle": 100,
         "low": 100,
-        "fog": 0
+        "fog": 48
       },
       "humidity": {
-        "value": 99
+        "value": 97.1
       },
       "dewPoint": {
-        "value": 1.7
+        "value": 2
       },
-      "start": "2026-12-22T07:00:00+01:00",
-      "end": "2026-12-22T13:00:00+01:00",
+      "start": "2026-12-22T06:00:00+01:00",
+      "end": "2026-12-22T12:00:00+01:00",
       "nominalStart": "2026-12-22T06:00:00+01:00",
       "nominalEnd": "2026-12-22T12:00:00+01:00"
     },
@@ -3708,32 +3790,35 @@
         "value": 0.5
       },
       "temperature": {
-        "value": 3,
+        "value": 2.2,
         "min": 3,
         "max": 3.5
       },
       "wind": {
-        "direction": 220,
-        "speed": 1.9
+        "direction": 216,
+        "speed": 1.8
       },
       "feelsLike": {
-        "value": 1
+        "value": 0
       },
       "pressure": {
         "value": 1007
       },
+      "uvIndex": {
+        "value": 1
+      },
       "cloudCover": {
-        "value": 97,
-        "high": 9,
-        "middle": 91,
-        "low": 77,
+        "value": 100,
+        "high": 70,
+        "middle": 100,
+        "low": 95,
         "fog": 0
       },
       "humidity": {
-        "value": 95.1
+        "value": 96.9
       },
       "dewPoint": {
-        "value": 2.2
+        "value": 1.6
       },
       "start": "2026-12-22T13:00:00+01:00",
       "end": "2026-12-22T19:00:00+01:00",
